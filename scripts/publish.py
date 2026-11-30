@@ -196,6 +196,17 @@ def reachable(url):
         return False
 
 
+def collaborators_for(it):
+    """Collab invite usernames for a reel: item 'collaborators' wins, else collab.json default for its type."""
+    if "collaborators" in it:
+        return it["collaborators"][:3]
+    try:
+        with open(os.path.join(ROOT, "collab.json"), encoding="utf-8") as f:
+            return json.load(f).get(it["type"], [])[:3]
+    except FileNotFoundError:
+        return []
+
+
 def publish_item(api, it):
     for m in it["media"] + ([it["cover"]] if it.get("cover") else []):
         if not reachable(url_for(m)):
@@ -212,7 +223,15 @@ def publish_item(api, it):
     elif t == "reel":
         p = dict(video_url=url_for(it["media"][0]), media_type="REELS", caption=cap, share_to_feed="true")
         if it.get("cover"): p["cover_url"] = url_for(it["cover"])
-        cid = api.container(**p)
+        collab = collaborators_for(it)
+        if collab:
+            try:
+                cid = api.container(**p, collaborators=json.dumps(collab))
+            except Exception as e:   # never lose the slot over a collab invite
+                alert(f"{it['id']}: collab invite to {', '.join(collab)} refused ({e}); posted without it")
+                cid = api.container(**p)
+        else:
+            cid = api.container(**p)
     elif t == "carousel":
         kids = []
         for m in it["media"]:
