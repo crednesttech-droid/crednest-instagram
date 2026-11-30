@@ -4830,5 +4830,41 @@
   "status": "ready",
   "requires": "N1217-unsecured",
   "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1218-pg-cg-teaser",
+  "type": "story",
+  "publish_at": "2026-12-18T12:50:00+05:30",
+  "media": [
+   "media/N1218-pg-cg-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1218-pg-cg",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1220-invoice-bill-teaser",
+  "type": "story",
+  "publish_at": "2026-12-20T12:50:00+05:30",
+  "media": [
+   "media/N1220-invoice-bill-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1220-invoice-bill",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1221-venture-debt-teaser",
+  "type": "story",
+  "publish_at": "2026-12-21T12:50:00+05:30",
+  "media": [
+   "media/N1221-venture-debt-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1221-venture-debt",
+  "source": "auto teaser (scripts/make_teasers.py)"
  }
 ]
