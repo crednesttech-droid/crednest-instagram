@@ -4866,5 +4866,65 @@
   "status": "ready",
   "requires": "N1221-venture-debt",
   "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1222-preship-teaser",
+  "type": "story",
+  "publish_at": "2026-12-22T19:50:00+05:30",
+  "media": [
+   "media/N1222-preship-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1222-preship",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1224-lrd-teaser",
+  "type": "story",
+  "publish_at": "2026-12-24T19:50:00+05:30",
+  "media": [
+   "media/N1224-lrd-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1224-lrd",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "F1225-christmas-teaser",
+  "type": "story",
+  "publish_at": "2026-12-25T12:50:00+05:30",
+  "media": [
+   "media/F1225-christmas-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "F1225-christmas",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1227-se-homeloan-teaser",
+  "type": "story",
+  "publish_at": "2026-12-27T12:50:00+05:30",
+  "media": [
+   "media/N1227-se-homeloan-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1227-se-homeloan",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N1228-topup-teaser",
+  "type": "story",
+  "publish_at": "2026-12-28T12:50:00+05:30",
+  "media": [
+   "media/N1228-topup-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N1228-topup",
+  "source": "auto teaser (scripts/make_teasers.py)"
  }
 ]
