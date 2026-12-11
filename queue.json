@@ -2047,7 +2047,7 @@
   "id": "N1212-3yr-fin",
   "type": "image",
   "publish_at": "2026-12-12T12:30:00+05:30",
-  "caption": "Bank asked for 3 years' financials? Here's why.\n\nLenders ask for three years of financials to see a trend: sales and margins, how debt moves, and whether profit turns into cash. One good year alone rarely tells that story.\n\n💬 Comment CHECKLIST and we'll DM you the free credit-pack checklist.\n\n#Financials #BusinessLoan #CreditPack #CredNest #SMEIndia\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "caption": "Bank asked for 3 years' financials? Here's why.\n\nEk achha saal kaafi nahi hota. Lender 3 saal ka trend dekhta hai: sales aur margin badh rahe hain ya nahi, debt badh raha hai ya ghat raha hai, aur profit sach mein cash ban raha hai ya nahi. File bhejne se pehle teeno saal ek saath padh lo.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#Financials #BusinessLoan #MSMELoan #ITR\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
   "topic": "Bank asked for 3 years' financials? Here's why.",
   "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
   "media": [
@@ -2073,7 +2073,7 @@
   "id": "N1213-fixed-float",
   "type": "carousel",
   "publish_at": "2026-12-13T12:30:00+05:30",
-  "caption": "Fixed or floating? Match the rate to your cash flow\n\nA fixed rate keeps EMIs steady but is often priced higher. A floating rate moves with its benchmark at each reset. Match the choice to how predictable your cash flow is.\n\n💬 Comment CHECKLIST and we'll DM you the free credit-pack checklist.\n\n#InterestRate #BusinessLoan #FloatingRate #CredNest #SMEIndia\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "caption": "Fixed or floating? Match the rate to your cash flow\n\nFixed rate mein EMI same rehti hai, par rate aksar thoda upar hota hai. Floating rate har reset pe benchmark ke saath upar-neeche hota hai. Cash flow pakka hai toh floating chal sakta hai; har mahine ka hisaab tight hai toh fixed ka sukoon dekho. Swipe karo, save karo.\n\nWhatsApp \"Hi\" to +91 98199 99057.\n\n#HomeLoan #FloatingRate #FixedRate #EMI\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
   "topic": "Fixed or floating? Match the rate to your cash flow",
   "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
   "media": [
@@ -2089,7 +2089,7 @@
   "id": "N1214-eblr",
   "type": "carousel",
   "publish_at": "2026-12-14T12:30:00+05:30",
-  "caption": "Repo-linked loans: how your EMI actually resets\n\nSince 2019, RBI has required many floating-rate retail and MSE loans to be linked to an external benchmark such as the repo rate, with resets at least once every three months. Know your benchmark, spread and reset dates.\n\nWhatsApp \"Hi\" to +91 98199 99057.\n\n#EBLR #RepoRate #HomeLoan #CredNest #EMI\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "caption": "Repo-linked loans: how your EMI actually resets\n\n2019 se RBI ne kai floating-rate retail aur MSE loans ko repo jaise external benchmark se jodna zaroori kiya, aur reset kam se kam har 3 mahine mein hota hai. Apne loan ka benchmark, spread aur reset date pata hona chahiye, warna rate kam hone pe bhi EMI wahi reh sakti hai. Save kar lo.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#RepoRate #EBLR #HomeLoan #EMI\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
   "topic": "Repo-linked loans: how your EMI actually resets",
   "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
   "media": [
@@ -2112,7 +2112,7 @@
    "media/N1215-advance-tax/reel.mp4"
   ],
   "cover": "media/N1215-advance-tax/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Advance tax due 15 Dec. Is your cash plan ready?” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2146,13 +2146,14 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N1216-packing-credit",
   "type": "image",
   "publish_at": "2026-12-16T12:30:00+05:30",
-  "caption": "Export order in hand? Ask about packing credit.\n\nPacking credit is pre-shipment finance for exporters. It funds raw material and production against a confirmed order or LC, and is repaid from export proceeds.\n\nWhatsApp \"Hi\" to +91 98199 99057.\n\nIndependent advice. Lender-led decisions.\n\n#ExportFinance #PackingCredit #TradeFinance #CredNest #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "caption": "Export order in hand? Ask about packing credit.\n\nPacking credit exporters ke liye pre-shipment finance hai. Confirmed order ya LC ke against raw material aur production ka paisa milta hai, aur export payment aane pe repay hota hai. Order haath mein hai aur cash atka hai? Pehle yeh option dekho.\n\nWhatsApp \"Hi\" to +91 98199 99057.\n\n#PackingCredit #ExportFinance #Exporters #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
   "topic": "Export order in hand? Ask about packing credit.",
   "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
   "media": [
@@ -2185,7 +2186,7 @@
    "media/N1217-unsecured/reel.mp4"
   ],
   "cover": "media/N1217-unsecured/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Unsecured business loan: what lenders check first” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2224,13 +2225,14 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N1218-pg-cg",
   "type": "carousel",
   "publish_at": "2026-12-18T12:30:00+05:30",
-  "caption": "Personal guarantee vs corporate guarantee: what you sign\n\nA personal guarantee makes you personally liable for the loan. A corporate guarantee puts another company behind it, with board approval and disclosure. Read the extent of every guarantee before signing.\n\n💬 Comment CHECKLIST and we'll DM you the free credit-pack checklist.\n\n#Guarantee #BusinessLoan #Promoter #CredNest #LoanDocuments\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "caption": "Personal guarantee vs corporate guarantee: what you sign\n\nPersonal guarantee mein aap khud loan ke liye zimmedar ho, ghar aur personal assets tak. Corporate guarantee mein doosri company loan ke peeche khadi hoti hai, board approval aur disclosure ke saath. Sign karne se pehle guarantee ki limit aur shartein zaroor padho. Swipe karo, save karo.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#PersonalGuarantee #BusinessLoan #MSMELoan #SME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
   "topic": "Personal guarantee vs corporate guarantee: what you sign",
   "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
   "media": [
@@ -2246,7 +2248,7 @@
   "id": "N1219-lrd",
   "type": "image",
   "publish_at": "2026-12-19T12:30:00+05:30",
-  "caption": "Rent coming in? Ask about lease rental discounting.\n\nLease rental discounting lets a property owner borrow against future rent from a leased property. Lenders look at the lease, the tenant and the rent track record.\n\nWhatsApp \"Hi\" to +91 98199 99057.\n\n#LeaseRentalDiscounting #LRD #CommercialProperty #CredNest #MumbaiBusiness\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "caption": "Rent coming in? Ask about lease rental discounting.\n\nProperty kiraye pe hai? Lease rental discounting (LRD) mein aane wale kiraye ke against loan milta hai. Lender lease agreement, tenant kaun hai aur kiraya kitne time se regular aa raha hai, yeh teeno dekhta hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#LeaseRentalDiscounting #LRD #CommercialProperty #LoanAgainstProperty\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
   "topic": "Rent coming in? Ask about lease rental discounting.",
   "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
   "media": [
@@ -2311,7 +2313,7 @@
    "media/N1222-preship/reel.mp4"
   ],
   "cover": "media/N1222-preship/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Pre-shipment finance in 30 seconds” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2345,7 +2347,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N1223-treds",
@@ -2384,7 +2387,7 @@
    "media/N1224-lrd/reel.mp4"
   ],
   "cover": "media/N1224-lrd/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Lease rental discounting explained” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2418,7 +2421,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "F1225-christmas",
@@ -2531,7 +2535,7 @@
    "media/N1229-msme-rank/reel.mp4"
   ],
   "cover": "media/N1229-msme-rank/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “CIBIL MSME rank: what moves it” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2565,7 +2569,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N1230-card-rollover",
@@ -2604,7 +2609,7 @@
    "media/N1231-gstr9/reel.mp4"
   ],
   "cover": "media/N1231-gstr9/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “31 Dec: GST annual return due. Lenders read it too” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2638,7 +2643,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "F0101-newyear",
@@ -2751,7 +2757,7 @@
    "media/N0105-inventory/reel.mp4"
   ],
   "cover": "media/N0105-inventory/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Inventory funding before the rush” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2785,7 +2791,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N0106-old-file",
@@ -2824,7 +2831,7 @@
    "media/N0107-promoter/reel.mp4"
   ],
   "cover": "media/N0107-promoter/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Promoter contribution: skin in the game” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2858,7 +2865,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N0108-machinery",
@@ -2945,7 +2953,7 @@
    "media/N0112-march-numbers/reel.mp4"
   ],
   "cover": "media/N0112-march-numbers/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Year-end books: lenders read your March numbers” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -2979,7 +2987,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N0113-mismatch",
@@ -3018,7 +3027,7 @@
    "media/N0114-bank-statement/reel.mp4"
   ],
   "cover": "media/N0114-bank-statement/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Your bank statement is your loan story” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -3052,7 +3061,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "F0115-sankranti",
@@ -3165,7 +3175,7 @@
    "media/N0119-reapply/reel.mp4"
   ],
   "cover": "media/N0119-reapply/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Loan rejected once? Fix this before reapplying” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -3199,7 +3209,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N0120-bt",
@@ -3238,7 +3249,7 @@
    "media/N0121-cards/reel.mp4"
   ],
   "cover": "media/N0121-cards/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Business on credit cards? Break the rollover” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -3272,7 +3283,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N0122-sanction",
@@ -3422,7 +3434,7 @@
    "media/N0128-venture-debt/reel.mp4"
   ],
   "cover": "media/N0128-venture-debt/cover.jpg",
-  "status": "ready",
+  "status": "hold",
   "alt_text": "Capital Desk reel: “Startup with revenue? When venture debt fits” over muted stock footage, ending on a WhatsApp card.",
   "voice_scenes": [
    {
@@ -3456,7 +3468,8 @@
   "voice_speaker": "sunny_en_social",
   "voice_pace": 1.0,
   "voice": "sarvam bulbul:v4-flash sunny_en_social",
-  "audio": "voice -14 LUFS + ducked music bed"
+  "audio": "voice -14 LUFS + ducked music bed",
+  "hold_reason": "v2 Capital Desk reel (English voice, CAPITAL DESK badge); replace with v3 motion reel"
  },
  {
   "id": "N0129-drawing-power",
@@ -4815,7 +4828,7 @@
    "media/N1215-advance-tax-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N1215-advance-tax",
   "source": "auto teaser (scripts/make_teasers.py)"
  },
@@ -4827,7 +4840,7 @@
    "media/N1217-unsecured-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N1217-unsecured",
   "source": "auto teaser (scripts/make_teasers.py)"
  },
@@ -4875,7 +4888,7 @@
    "media/N1222-preship-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N1222-preship",
   "source": "auto teaser (scripts/make_teasers.py)"
  },
@@ -4887,7 +4900,7 @@
    "media/N1224-lrd-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N1224-lrd",
   "source": "auto teaser (scripts/make_teasers.py)"
  },
