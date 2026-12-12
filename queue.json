@@ -4942,7 +4942,7 @@
  },
  {
   "type": "reel",
-  "status": "needs_voice",
+  "status": "ready",
   "voice_speaker": "shubh",
   "voice_model": "bulbul:v3",
   "voice_lang": "hi-IN",
@@ -4998,7 +4998,7 @@
  },
  {
   "type": "reel",
-  "status": "needs_voice",
+  "status": "ready",
   "voice_speaker": "shubh",
   "voice_model": "bulbul:v3",
   "voice_lang": "hi-IN",
