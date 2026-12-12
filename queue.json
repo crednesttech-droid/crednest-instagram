@@ -4939,5 +4939,123 @@
   "status": "ready",
   "requires": "N1228-topup",
   "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "type": "reel",
+  "status": "needs_voice",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "source": "December v3 repair (Claude, 12 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "id": "D15-advance-tax-pov",
+  "publish_at": "2026-12-15T19:30:00+05:30",
+  "media": [
+   "media/D15-advance-tax-pov/reel.mp4"
+  ],
+  "cover": "media/D15-advance-tax-pov/cover.jpg",
+  "topic": "POV: 15 Dec advance tax. Cash kahan se?",
+  "format_test": "A: POV phone",
+  "alt_text": "POV phone reel: three steps to plan December cash for the advance tax instalment, salaries and EMIs",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.2,
+    "text": "Pandrah December, advance tax. Aur salary, EMI bhi isi hafte.",
+    "say": "पंद्रह December, advance tax. और salary, EMI भी इसी हफ़्ते।"
+   },
+   {
+    "start": 3.2,
+    "end": 6.0,
+    "text": "Ek: December ke saare outflow ek sheet pe.",
+    "say": "एक: December के सारे outflow एक sheet पे।"
+   },
+   {
+    "start": 6.0,
+    "end": 9.0,
+    "text": "Do: stock wali CC limit se tax mat bharo.",
+    "say": "दो: stock वाली CC limit से tax मत भरो।"
+   },
+   {
+    "start": 9.0,
+    "end": 12.0,
+    "text": "Teen: kami dikhe toh bank se pehle baat karo.",
+    "say": "तीन: कमी दिखे तो bank से पहले बात करो।"
+   },
+   {
+    "start": 12.0,
+    "end": 14.8,
+    "text": "Checklist chahiye? Comment karo CHECKLIST.",
+    "say": "Checklist चाहिए? Comment करो CHECKLIST।"
+   }
+  ],
+  "caption": "POV: 15 Dec advance tax. Cash kahan se?\n\nAdvance tax ki kisht, staff ki salary aur EMI, teeno ek hi hafte. December ke saare outflow ek sheet pe likho, stock ke liye mili CC limit ko tax bharne mein mat lagao, aur kami dikhe toh deadline se pehle lender se baat karo.\n\nIllustrative example, not a client case or testimonial.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#AdvanceTax #CashFlow #WorkingCapital #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "type": "reel",
+  "status": "needs_voice",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "source": "December v3 repair (Claude, 12 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "id": "D17-unsecured-list",
+  "publish_at": "2026-12-17T19:30:00+05:30",
+  "media": [
+   "media/D17-unsecured-list/reel.mp4"
+  ],
+  "cover": "media/D17-unsecured-list/cover.jpg",
+  "topic": "Bina collateral ₹25 lakh? Lender pehle 4 cheez dekhta hai",
+  "format_test": "B: list",
+  "alt_text": "List reel: four things a lender checks before an unsecured business loan",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Bina collateral pachees lakh? Lender pehle chaar cheez dekhta hai.",
+    "say": "बिना collateral पच्चीस लाख? Lender पहले चार चीज़ देखता है।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.8,
+    "text": "Ek: bank statement mein bounce nahi.",
+    "say": "एक: bank statement में bounce नहीं।"
+   },
+   {
+    "start": 5.8,
+    "end": 8.2,
+    "text": "Do: GST aur ITR ke numbers match.",
+    "say": "दो: GST और ITR के numbers match।"
+   },
+   {
+    "start": 8.2,
+    "end": 10.4,
+    "text": "Teen: CIBIL pe purana record.",
+    "say": "तीन: CIBIL पे पुराना record।"
+   },
+   {
+    "start": 10.4,
+    "end": 12.8,
+    "text": "Chaar: EMI ke baad kitna bachta hai.",
+    "say": "चार: EMI के बाद कितना बचता है।"
+   },
+   {
+    "start": 12.8,
+    "end": 15.4,
+    "text": "Aapka kaunsa weak hai? Comment karo.",
+    "say": "आपका कौनसा weak है? Comment करो।"
+   }
+  ],
+  "caption": "Bina collateral ₹25 lakh? Lender pehle 4 cheez dekhta hai\n\nUnsecured business loan mein security nahi hoti, isliye lender aapke record pe chalta hai: bank statement mein bounce, GST aur ITR ka match, CIBIL history, aur maujooda EMI ke baad kitna cash bachta hai. ₹25 lakh sirf example hai. Apply karne se pehle yeh chaar khud check karo.\n\nIllustrative example, not a client case or testimonial.\n\nAapka kaunsa weak hai? Comment karo 1, 2, 3 ya 4, free credit-pack checklist DM mein bhejenge.\n\n#UnsecuredLoan #BusinessLoan #MSMELoan #CIBILScore\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
  }
 ]

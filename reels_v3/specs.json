@@ -747,5 +747,185 @@
     "sub": "Comment karo: 1, 2 ya 3"
    }
   ]
+ },
+ "D15-advance-tax-pov": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "phone",
+    "big": "POV: 15 Dec advance tax. Cash kahan se?",
+    "hi": [
+     "15 Dec"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "title": "CA",
+      "text": "Advance tax ki kisht 15 Dec tak bharni hai.",
+      "at": 0
+     },
+     {
+      "side": "out",
+      "text": "Salary aur EMI bhi isi hafte. Paisa kahan se?",
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "POV: 15 Dec advance tax. Cash kahan se?",
+    "hi": [
+     "15 Dec"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "title": "CA",
+      "text": "Advance tax ki kisht 15 Dec tak bharni hai.",
+      "at": 0
+     },
+     {
+      "side": "out",
+      "text": "Salary aur EMI bhi isi hafte. Paisa kahan se?",
+      "at": 0
+     },
+     {
+      "side": "in",
+      "text": "1. December ke saare outflow ek sheet pe",
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "POV: 15 Dec advance tax. Cash kahan se?",
+    "hi": [
+     "15 Dec"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "title": "CA",
+      "text": "Advance tax ki kisht 15 Dec tak bharni hai.",
+      "at": 0
+     },
+     {
+      "side": "out",
+      "text": "Salary aur EMI bhi isi hafte. Paisa kahan se?",
+      "at": 0
+     },
+     {
+      "side": "in",
+      "text": "1. December ke saare outflow ek sheet pe",
+      "at": 0
+     },
+     {
+      "side": "in",
+      "text": "2. Stock wali CC limit se tax mat bharo",
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "POV: 15 Dec advance tax. Cash kahan se?",
+    "hi": [
+     "15 Dec"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "title": "CA",
+      "text": "Advance tax ki kisht 15 Dec tak bharni hai.",
+      "at": 0
+     },
+     {
+      "side": "out",
+      "text": "Salary aur EMI bhi isi hafte. Paisa kahan se?",
+      "at": 0
+     },
+     {
+      "side": "in",
+      "text": "1. December ke saare outflow ek sheet pe",
+      "at": 0
+     },
+     {
+      "side": "in",
+      "text": "2. Stock wali CC limit se tax mat bharo",
+      "at": 0
+     },
+     {
+      "side": "in",
+      "text": "3. Kami dikhe toh bank se pehle baat karo",
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "end",
+    "big": "Aapka December plan ready hai?",
+    "sub": "Comment CHECKLIST"
+   }
+  ]
+ },
+ "D17-unsecured-list": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Bina collateral ₹25 lakh? Lender pehle 4 cheez dekhta hai",
+    "hi": [
+     "₹25",
+     "lakh"
+    ],
+    "size": 104
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Bank statement: bounce nahi",
+    "hi": [
+     "bounce"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "GST aur ITR ke numbers match",
+    "hi": [
+     "match"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "CIBIL pe purana record",
+    "hi": [
+     "CIBIL"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "EMI ke baad kitna bachta hai",
+    "hi": [
+     "bachta"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka kaunsa weak hai?",
+    "sub": "Comment karo: 1, 2, 3 ya 4",
+    "hi": [
+     "weak"
+    ]
+   }
+  ]
  }
 }
