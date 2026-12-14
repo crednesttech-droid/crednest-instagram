@@ -5057,5 +5057,65 @@
    }
   ],
   "caption": "Bina collateral ₹25 lakh? Lender pehle 4 cheez dekhta hai\n\nUnsecured business loan mein security nahi hoti, isliye lender aapke record pe chalta hai: bank statement mein bounce, GST aur ITR ka match, CIBIL history, aur maujooda EMI ke baad kitna cash bachta hai. ₹25 lakh sirf example hai. Apply karne se pehle yeh chaar khud check karo.\n\nIllustrative example, not a client case or testimonial.\n\nAapka kaunsa weak hai? Comment karo 1, 2, 3 ya 4, free credit-pack checklist DM mein bhejenge.\n\n#UnsecuredLoan #BusinessLoan #MSMELoan #CIBILScore\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "F0101-newyear-teaser",
+  "type": "story",
+  "publish_at": "2027-01-01T12:50:00+05:30",
+  "media": [
+   "media/F0101-newyear-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "F0101-newyear",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0103-gst-bank-teaser",
+  "type": "story",
+  "publish_at": "2027-01-03T12:50:00+05:30",
+  "media": [
+   "media/N0103-gst-bank-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0103-gst-bank",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0104-year-end-teaser",
+  "type": "story",
+  "publish_at": "2027-01-04T12:50:00+05:30",
+  "media": [
+   "media/N0104-year-end-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0104-year-end",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D15-advance-tax-pov-teaser",
+  "type": "story",
+  "publish_at": "2026-12-15T19:50:00+05:30",
+  "media": [
+   "media/D15-advance-tax-pov-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D15-advance-tax-pov",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D17-unsecured-list-teaser",
+  "type": "story",
+  "publish_at": "2026-12-17T19:50:00+05:30",
+  "media": [
+   "media/D17-unsecured-list-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D17-unsecured-list",
+  "source": "auto teaser (scripts/make_teasers.py)"
  }
 ]
