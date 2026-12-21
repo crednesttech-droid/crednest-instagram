@@ -5117,5 +5117,41 @@
   "status": "ready",
   "requires": "D17-unsecured-list",
   "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0108-machinery-teaser",
+  "type": "story",
+  "publish_at": "2027-01-08T12:50:00+05:30",
+  "media": [
+   "media/N0108-machinery-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0108-machinery",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0110-wc-sizing-teaser",
+  "type": "story",
+  "publish_at": "2027-01-10T12:50:00+05:30",
+  "media": [
+   "media/N0110-wc-sizing-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0110-wc-sizing",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0111-bank-nbfc-teaser",
+  "type": "story",
+  "publish_at": "2027-01-11T12:50:00+05:30",
+  "media": [
+   "media/N0111-bank-nbfc-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0111-bank-nbfc",
+  "source": "auto teaser (scripts/make_teasers.py)"
  }
 ]
