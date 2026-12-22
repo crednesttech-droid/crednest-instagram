@@ -5153,5 +5153,197 @@
   "status": "ready",
   "requires": "N0111-bank-nbfc",
   "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "type": "reel",
+  "status": "needs_voice",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "source": "December v3 repair (Claude, 23 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "format_test": "B: list",
+  "id": "D24-reject-next",
+  "publish_at": "2026-12-24T19:30:00+05:30",
+  "topic": "Loan reject hua? Dobara apply se pehle 4 kaam",
+  "alt_text": "List reel: four steps after a loan rejection before applying again",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.2,
+    "text": "Loan reject hua? Dobara apply se pehle chaar kaam.",
+    "say": "Loan reject हुआ? दोबारा apply से पहले चार काम।"
+   },
+   {
+    "start": 3.2,
+    "end": 5.8,
+    "text": "Ek: reject ki wajah likhit mein poochho.",
+    "say": "एक: reject की वजह लिखित में पूछो।"
+   },
+   {
+    "start": 5.8,
+    "end": 8.2,
+    "text": "Do: apni CIBIL report khud nikalo.",
+    "say": "दो: अपनी CIBIL report खुद निकालो।"
+   },
+   {
+    "start": 8.2,
+    "end": 10.6,
+    "text": "Teen: har jagah apply karna band.",
+    "say": "तीन: हर जगह apply करना बंद।"
+   },
+   {
+    "start": 10.6,
+    "end": 13.2,
+    "text": "Chaar: file theek karo, phir ek lender.",
+    "say": "चार: file ठीक करो, फिर एक lender।"
+   },
+   {
+    "start": 13.2,
+    "end": 15.8,
+    "text": "Aapka loan kyun ruka? Comment karo.",
+    "say": "आपका loan क्यों रुका? Comment करो।"
+   }
+  ],
+  "caption": "Loan reject hua? Dobara apply se pehle 4 kaam\n\nReject ke turant baad har bank mein apply karna galti hai: har application ek naya enquiry hai. Pehle wajah likhit mein poochho, apni CIBIL report khud dekho, file ki kami theek karo, aur phir soch-samajh ke ek lender ke paas jao.\n\nAapka loan kyun ruka? Comment karo 1, 2, 3 ya 4, free credit-pack checklist DM mein bhejenge.\n\n#LoanRejection #CIBILScore #BusinessLoan #PersonalLoan\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "media": [
+   "media/D24-reject-next/reel.mp4"
+  ],
+  "cover": "media/D24-reject-next/cover.jpg"
+ },
+ {
+  "type": "reel",
+  "status": "needs_voice",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "source": "December v3 repair (Claude, 23 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "format_test": "B: list",
+  "id": "D29-10lakh-docs",
+  "publish_at": "2026-12-29T19:30:00+05:30",
+  "topic": "₹10 lakh business loan? Bank pehle yeh 5 papers maangta hai",
+  "alt_text": "List reel: five documents a bank usually asks for a business loan",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Das lakh ka business loan? Bank pehle yeh paanch papers maangta hai.",
+    "say": "दस लाख का business loan? Bank पहले यह पाँच papers माँगता है।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.8,
+    "text": "Ek: do saal ki ITR aur financials.",
+    "say": "एक: दो साल की ITR और financials।"
+   },
+   {
+    "start": 5.8,
+    "end": 7.6,
+    "text": "Do: GST returns.",
+    "say": "दो: GST returns।"
+   },
+   {
+    "start": 7.6,
+    "end": 10.0,
+    "text": "Teen: baarah mahine ka bank statement.",
+    "say": "तीन: बारह महीने का bank statement।"
+   },
+   {
+    "start": 10.0,
+    "end": 12.0,
+    "text": "Chaar: KYC aur Udyam.",
+    "say": "चार: KYC और Udyam।"
+   },
+   {
+    "start": 12.0,
+    "end": 14.4,
+    "text": "Paanch: chal rahe loans ki details.",
+    "say": "पाँच: चल रहे loans की details।"
+   },
+   {
+    "start": 14.4,
+    "end": 17.2,
+    "text": "Kaunsa missing hai? Comment karo checklist.",
+    "say": "कौनसा missing है? Comment करो checklist।"
+   }
+  ],
+  "caption": "₹10 lakh business loan? Bank pehle yeh 5 papers maangta hai\n\nAam taur pe lender ITR aur financials, GST returns, 12 mahine ka bank statement, KYC aur Udyam, aur chal rahe loans ki sanction details maangta hai. List lender aur loan ke hisaab se badal sakti hai, lekin yeh paanch ready rakhoge toh file atakti nahi. ₹10 lakh sirf example hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#BusinessLoan #MSMELoan #LoanDocuments #GST\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "media": [
+   "media/D29-10lakh-docs/reel.mp4"
+  ],
+  "cover": "media/D29-10lakh-docs/cover.jpg"
+ },
+ {
+  "type": "reel",
+  "status": "needs_voice",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "source": "December v3 repair (Claude, 23 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "format_test": "B: list",
+  "id": "D31-newyear-4",
+  "publish_at": "2026-12-31T19:30:00+05:30",
+  "topic": "2027 mein loan chahiye? Aaj se yeh 4 kaam",
+  "alt_text": "List reel: four things to do now if you need a loan in 2027",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.0,
+    "text": "Do hazaar sattaees mein loan chahiye? Aaj se yeh chaar kaam.",
+    "say": "दो हज़ार सत्ताईस में loan चाहिए? आज से यह चार काम।"
+   },
+   {
+    "start": 3.0,
+    "end": 5.2,
+    "text": "Ek: CIBIL report check karo.",
+    "say": "एक: CIBIL report check करो।"
+   },
+   {
+    "start": 5.2,
+    "end": 7.4,
+    "text": "Do: purane overdue band karo.",
+    "say": "दो: पुराने overdue बंद करो।"
+   },
+   {
+    "start": 7.4,
+    "end": 9.6,
+    "text": "Teen: GST aur ITR match karo.",
+    "say": "तीन: GST और ITR match करो।"
+   },
+   {
+    "start": 9.6,
+    "end": 11.8,
+    "text": "Chaar: saari EMIs ek list mein.",
+    "say": "चार: सारी EMIs एक list में।"
+   },
+   {
+    "start": 11.8,
+    "end": 14.4,
+    "text": "Aapka plan kya hai? Comment karo checklist.",
+    "say": "आपका plan क्या है? Comment करो checklist।"
+   }
+  ],
+  "caption": "2027 mein loan chahiye? Aaj se yeh 4 kaam\n\nNaye saal mein loan ki file achhi chahiye toh tayyari aaj se: CIBIL report dekho, purane overdue band karo, GST aur ITR ke numbers milao, aur saari chal rahi EMIs ki ek list banao. Happy New Year in advance!\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#NewYear2027 #CIBILScore #BusinessLoan #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion.",
+  "media": [
+   "media/D31-newyear-4/reel.mp4"
+  ],
+  "cover": "media/D31-newyear-4/cover.jpg"
  }
 ]

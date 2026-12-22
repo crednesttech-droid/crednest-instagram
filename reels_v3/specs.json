@@ -927,5 +927,195 @@
     ]
    }
   ]
+ },
+ "D24-reject-next": {
+  "series": "LOAN REJECT KYUN?",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Loan reject hua? Dobara apply se pehle 4 kaam",
+    "hi": [
+     "reject",
+     "4"
+    ],
+    "size": 104
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Reject ki wajah likhit mein poochho",
+    "hi": [
+     "wajah"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Apni CIBIL report khud nikalo",
+    "hi": [
+     "CIBIL"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Har jagah apply karna band",
+    "hi": [
+     "band"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "File theek karo, phir ek lender",
+    "hi": [
+     "ek"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka loan kyun ruka?",
+    "sub": "Comment karo: 1, 2, 3 ya 4",
+    "hi": [
+     "ruka"
+    ]
+   }
+  ]
+ },
+ "D29-10lakh-docs": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "₹10 lakh business loan? Bank pehle yeh 5 papers maangta hai",
+    "hi": [
+     "₹10",
+     "lakh",
+     "5"
+    ],
+    "size": 104
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "2 saal ki ITR aur financials",
+    "hi": [
+     "ITR"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "GST returns",
+    "hi": [
+     "GST"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "12 mahine ka bank statement",
+    "hi": [
+     "12"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "KYC aur Udyam",
+    "hi": [
+     "Udyam"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "5",
+    "big": "Chal rahe loans ki details",
+    "hi": [
+     "loans"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Kaunsa paper missing hai?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "missing"
+    ]
+   }
+  ]
+ },
+ "D31-newyear-4": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "2027 mein loan chahiye? Aaj se yeh 4 kaam",
+    "hi": [
+     "2027",
+     "4"
+    ],
+    "size": 104
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "CIBIL report check karo",
+    "hi": [
+     "CIBIL"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Purane overdue band karo",
+    "hi": [
+     "overdue"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "GST aur ITR match karo",
+    "hi": [
+     "match"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Saari EMIs ek list mein",
+    "hi": [
+     "list"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka 2027 plan kya hai?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "2027"
+    ]
+   }
+  ]
  }
 }
