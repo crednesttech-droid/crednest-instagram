@@ -17,7 +17,8 @@ Env: IG_ACCESS_TOKEN (backfill only, to list the Instagram posts),
      The run stops if the token belongs to any other Page or a personal profile.
      MEDIA_BASE_URL, GRAPH_VERSION (default v23.0).
 
-Stories are not synced automatically; --only <story id> posts one as a Page story. Reels go up as Page videos.
+Stories sync too: a story live on Instagram in the last 36 h goes up as a Page story (each frame).
+Older stories are never posted late. Reels go up as Page videos.
 Instagram-only CTAs ("Comment CHECKLIST ... DM") are swapped for the WhatsApp CTA,
 because comment-to-DM runs on Instagram only.
 """
@@ -31,6 +32,7 @@ FB_STATE = os.path.join(ROOT, "state", "fb_published.json")
 IST = timezone(timedelta(hours=5, minutes=30))
 SYNC_WINDOW = timedelta(hours=36)
 FEED_TYPES = ("image", "carousel", "reel")
+SYNC_TYPES = FEED_TYPES + ("story",)
 CREDNEST_PAGE_ID = "947427528464704"   # CredNest.io (Business Suite asset id)
 WHATSAPP_CTA = 'WhatsApp "Hi" to +91 98199 99057.'
 IG_ONLY_CTAS = (
@@ -107,9 +109,12 @@ class Page:
         if t == "reel":
             return self.call("POST", f"{self.id}/videos", file_url=url_for(it["media"][0]),
                              description=msg, **extra)["id"]
-        if t == "story":   # Page photo story: upload unpublished photo, then publish it as a story
-            pid = self.call("POST", f"{self.id}/photos", url=url_for(it["media"][0]), published="false")["id"]
-            return self.call("POST", f"{self.id}/photo_stories", photo_id=pid).get("post_id") or pid
+        if t == "story":   # Page photo story per frame: upload unpublished photo, then publish it as a story
+            out = []
+            for m in it["media"]:
+                pid = self.call("POST", f"{self.id}/photos", url=url_for(m), published="false")["id"]
+                out.append(self.call("POST", f"{self.id}/photo_stories", photo_id=pid).get("post_id") or pid)
+            return ",".join(out)
         raise RuntimeError(f"{it['id']}: type {t} is not cross-posted")
 
 
@@ -148,11 +153,14 @@ def pick(queue, ig, fb, now, backfill, only, done_ig=frozenset()):
     if only:
         return [items[o.strip()] for o in only.split(",") if o.strip()]
     out = []
-    for iid, rec in sorted(ig.items(), key=lambda kv: kv[1]["published"]):
+    for iid, rec in sorted(ig.items(), key=lambda kv: kv[1].get("published", "")):
         it = items.get(iid)
-        if not it or it["type"] not in FEED_TYPES or iid in fb or str(rec.get("media_id")) in done_ig:
+        if not it or it["type"] not in SYNC_TYPES or iid in fb or not rec.get("published"):
             continue
-        if not backfill and now - datetime.fromisoformat(rec["published"]) > SYNC_WINDOW:
+        if str(rec.get("media_id")) in done_ig:
+            continue
+        old = now - datetime.fromisoformat(rec["published"]) > SYNC_WINDOW
+        if old and (not backfill or it["type"] == "story"):   # a story is never posted late
             continue
         out.append(it)
     return out
