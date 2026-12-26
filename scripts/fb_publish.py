@@ -99,6 +99,28 @@ class Page:
         except urllib.error.HTTPError as e:
             raise RuntimeError(f"{method} {path}: {e.code} {e.read().decode()[:500]}")
 
+    def upload_video(self, src, msg):
+        """Fallback for Drive-hosted reels: fetch the file here and send it as multipart 'source'."""
+        with urllib.request.urlopen(src, timeout=300) as r:
+            if "video" not in r.headers.get("Content-Type", ""):
+                raise RuntimeError(f"{src}: not a video ({r.headers.get('Content-Type')})")
+            blob = r.read()
+        b = "----crednest" + os.urandom(8).hex()
+        parts = []
+        for k, v in (("access_token", self.token), ("description", msg)):
+            parts.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+        parts.append(f'--{b}\r\nContent-Disposition: form-data; name="source"; filename="reel.mp4"\r\n'
+                     f'Content-Type: video/mp4\r\n\r\n'.encode() + blob + b"\r\n")
+        parts.append(f"--{b}--\r\n".encode())
+        url = self.base.replace("graph.facebook.com", "graph-video.facebook.com") + f"/{self.id}/videos"
+        req = urllib.request.Request(url, data=b"".join(parts), method="POST",
+                                     headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.load(r)["id"]
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"upload {self.id}/videos: {e.code} {e.read().decode()[:500]}")
+
     def post(self, it, backdate=None):
         t, msg = it["type"], fb_caption(it.get("caption", ""))
         extra = {}   # Graph API no longer accepts backdated_time; posts go out with today's date
@@ -110,8 +132,14 @@ class Page:
             media = {f"attached_media[{n}]": json.dumps({"media_fbid": i}) for n, i in enumerate(ids)}
             return self.call("POST", f"{self.id}/feed", message=msg, **media, **extra)["id"]
         if t == "reel":
-            return self.call("POST", f"{self.id}/videos", file_url=url_for(it["media"][0]),
-                             description=msg, **extra)["id"]
+            src = url_for(it["media"][0])
+            try:
+                return self.call("POST", f"{self.id}/videos", file_url=src, description=msg, **extra)["id"]
+            except RuntimeError as e:
+                if "drive.usercontent.google.com" not in src:
+                    raise
+                print(f"{it['id']}: file_url refused ({e}); uploading the file directly")
+                return self.upload_video(src, msg)
         if t == "story":   # Page photo story per frame: upload unpublished photo, then publish it as a story
             out = []
             for m in it["media"]:
