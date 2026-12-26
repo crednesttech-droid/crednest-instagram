@@ -27,6 +27,8 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "queue.json")
+FB_ONLY_QUEUE = os.path.join(ROOT, "fb_queue.json")   # Facebook-only items (YouTube-style Shorts); never sent to Instagram
+FB_ONLY_LATE = timedelta(hours=30)                     # a missed day is skipped, never bunched with the next
 IG_STATE = os.path.join(ROOT, "state", "published.json")
 FB_STATE = os.path.join(ROOT, "state", "fb_published.json")
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -167,6 +169,15 @@ def pick(queue, ig, fb, now, backfill, only, done_ig=frozenset()):
     return out
 
 
+def pick_fb_only(fbq, fb, now, only=None):
+    """Facebook-only items whose time has come (status ready, not posted, at most 30 h late)."""
+    if only:
+        want = {o.strip() for o in only.split(",")}
+        return [it for it in fbq if it["id"] in want]
+    return [it for it in fbq if it.get("status") == "ready" and it["id"] not in fb
+            and now - FB_ONLY_LATE <= datetime.fromisoformat(it["publish_at"]) <= now]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -184,7 +195,10 @@ def main():
         todo = [ig_to_item(m) for m in ig_posts() if m["id"] not in done_ig]
         todo = [t for t in todo if t["media"]][: a.limit]
     else:
-        todo = pick(queue, ig, fb, now, a.backfill, a.only, done_ig)[: a.limit]
+        fb_only_ids = a.only if a.only and a.only.startswith("FB") else None
+        todo = [] if fb_only_ids else pick(queue, ig, fb, now, a.backfill, a.only, done_ig)[: a.limit]
+        if not a.backfill and (fb_only_ids or not a.only):
+            todo += pick_fb_only(load(FB_ONLY_QUEUE, []), fb, now, fb_only_ids)
     print(f"{len(todo)} item(s) to post on Facebook")
     for it in todo:
         print(f"- {it['id']} ({it['type']}, {len(it['media'])} file(s)): {it.get('topic', '')}")
