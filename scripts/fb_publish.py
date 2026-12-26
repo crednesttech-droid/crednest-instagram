@@ -38,6 +38,7 @@ WHATSAPP_CTA = 'WhatsApp "Hi" to +91 98199 99057.'
 IG_ONLY_CTAS = (
     "💬 Comment CHECKLIST and we'll DM you the free credit-pack checklist.",
     "💬 Comment CHECKLIST and we will DM you our free credit-pack checklist.",
+    "💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.",
 )
 
 
