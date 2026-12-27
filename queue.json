@@ -5350,7 +5350,7 @@
   "id": "D0105-stock-season",
   "type": "reel",
   "publish_at": "2027-01-05T19:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0105-stock-season/reel.mp4"
   ],
