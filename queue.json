@@ -5406,7 +5406,7 @@
   "id": "D0107-apna-paisa",
   "type": "reel",
   "publish_at": "2027-01-07T19:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0107-apna-paisa/reel.mp4"
   ],
