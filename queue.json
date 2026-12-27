@@ -5345,5 +5345,433 @@
    "media/D31-newyear-4/reel.mp4"
   ],
   "cover": "media/D31-newyear-4/cover.jpg"
+ },
+ {
+  "id": "D0105-stock-season",
+  "type": "reel",
+  "publish_at": "2027-01-05T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0105-stock-season/reel.mp4"
+  ],
+  "cover": "media/D0105-stock-season/cover.jpg",
+  "topic": "Season se pehle stock? Paisa ke 3 raaste",
+  "alt_text": "List reel: Season se pehle stock? Paisa ke 3 raaste",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Season se pehle stock? Paisa ke 3 raaste",
+    "say": "Season से पहले stock? पैसे के तीन रास्ते।"
+   },
+   {
+    "start": 3.4,
+    "end": 6.4,
+    "text": "Ek: CC limit badhwao, stock statement ke saath",
+    "say": "एक: सी सी limit बढ़वाओ, stock statement के साथ"
+   },
+   {
+    "start": 6.4,
+    "end": 9.37,
+    "text": "Do: Supplier se credit days poochho",
+    "say": "दो: Supplier से credit days पूछो"
+   },
+   {
+    "start": 9.37,
+    "end": 12.34,
+    "text": "Teen: Short-term working capital loan",
+    "say": "तीन: Short-term working capital loan"
+   },
+   {
+    "start": 12.34,
+    "end": 15.14,
+    "text": "Aap kaunsa use karte ho?",
+    "say": "आप कौनसा use करते हो? Comment करो।"
+   }
+  ],
+  "caption": "Season se pehle stock? Paisa ke 3 raaste\n\nSeason ka stock pehle khareedna padta hai, paisa baad mein aata hai. Teen raaste: stock statement ke saath CC limit badhwana, supplier se zyada credit days lena, ya short-term working capital loan. Kaunsa sasta aur sahi hai, yeh aapke cycle pe depend karta hai.\n\nAap kaunsa use karte ho? Comment karo: 1, 2 ya 3, free credit-pack checklist DM mein bhejenge.\n\n#WorkingCapital #InventoryFinance #CashCredit #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0107-apna-paisa",
+  "type": "reel",
+  "publish_at": "2027-01-07T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0107-apna-paisa/reel.mp4"
+  ],
+  "cover": "media/D0107-apna-paisa/cover.jpg",
+  "topic": "₹1 crore project loan? Pehle aapka 'apna paisa' dikhao",
+  "alt_text": "List reel: ₹1 crore project loan? Pehle aapka 'apna paisa' dikhao",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "₹1 crore project loan? Pehle aapka 'apna paisa' dikhao",
+    "say": "एक करोड़ का project loan? पहले आपका अपना पैसा दिखाओ।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.81,
+    "text": "Ek: Apna hissa kitna lagaya",
+    "say": "एक: अपना हिस्सा कितना लगाया"
+   },
+   {
+    "start": 5.81,
+    "end": 8.43,
+    "text": "Do: Paisa kahan se aaya, proof",
+    "say": "दो: पैसा कहाँ से आया, proof"
+   },
+   {
+    "start": 8.43,
+    "end": 11.43,
+    "text": "Teen: Bank account mein dikhna chahiye",
+    "say": "तीन: Bank account में दिखना चाहिए"
+   },
+   {
+    "start": 11.43,
+    "end": 14.33,
+    "text": "Chaar: Udhaar ko apna paisa mat batao",
+    "say": "चार: उधार को अपना पैसा मत बताओ"
+   },
+   {
+    "start": 14.33,
+    "end": 17.13,
+    "text": "Aapka hissa ready hai?",
+    "say": "आपका हिस्सा ready है? Comment करो checklist।"
+   }
+  ],
+  "caption": "₹1 crore project loan? Pehle aapka 'apna paisa' dikhao\n\nProject loan mein lender pehle promoter ka apna contribution dekhta hai: kitna lagaya, kahan se aaya, aur kya woh bank mein dikh raha hai. Doosron se liya udhaar apna paisa nahi gina jaata. ₹1 crore sirf example hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#ProjectFinance #PromoterContribution #BusinessLoan #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0112-march-books",
+  "type": "reel",
+  "publish_at": "2027-01-12T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0112-march-books/reel.mp4"
+  ],
+  "cover": "media/D0112-march-books/cover.jpg",
+  "topic": "31 March ke numbers hi agle loan ki file hain. 4 cheez abhi theek karo",
+  "alt_text": "List reel: 31 March ke numbers hi agle loan ki file hain. 4 cheez abhi theek karo",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "31 March ke numbers hi agle loan ki file hain. 4 cheez abhi theek karo",
+    "say": "इकत्तीस March के numbers ही अगले loan की file हैं। चार चीज़ अभी ठीक करो।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.88,
+    "text": "Ek: Purane debtors saaf karo",
+    "say": "एक: पुराने debtors साफ़ करो"
+   },
+   {
+    "start": 5.88,
+    "end": 8.01,
+    "text": "Do: Stock sahi value pe",
+    "say": "दो: Stock सही value पे"
+   },
+   {
+    "start": 8.01,
+    "end": 10.21,
+    "text": "Teen: Cash withdrawals kam",
+    "say": "तीन: Cash withdrawals कम"
+   },
+   {
+    "start": 10.21,
+    "end": 12.34,
+    "text": "Chaar: Books aur GST match",
+    "say": "चार: Books और GST match"
+   },
+   {
+    "start": 12.34,
+    "end": 15.14,
+    "text": "Aapki books ready hain?",
+    "say": "आपकी books ready हैं? Comment करो checklist।"
+   }
+  ],
+  "caption": "31 March ke numbers hi agle loan ki file hain. 4 cheez abhi theek karo\n\nLender agle saal aapki 31 March ki balance sheet padhega. Abhi teen mahine hain: purane debtors ka hisaab, stock ki sahi value, kam cash withdrawals, aur books ka GST se match. Baad mein theek karna mushkil hota hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#YearEnd #BalanceSheet #BusinessLoan #MSMELoan\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0114-statement-4",
+  "type": "reel",
+  "publish_at": "2027-01-14T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0114-statement-4/reel.mp4"
+  ],
+  "cover": "media/D0114-statement-4/cover.jpg",
+  "topic": "Bank statement mein yeh 4 cheez lender ko darati hain",
+  "alt_text": "List reel: Bank statement mein yeh 4 cheez lender ko darati hain",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Bank statement mein yeh 4 cheez lender ko darati hain",
+    "say": "Bank statement में यह चार चीज़ lender को डराती हैं।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.6,
+    "text": "Ek: Cheque ya EMI bounce",
+    "say": "एक: Cheque या EMI bounce"
+   },
+   {
+    "start": 5.6,
+    "end": 8.15,
+    "text": "Do: Month-end pe zero balance",
+    "say": "दो: Month-end पे zero balance"
+   },
+   {
+    "start": 8.15,
+    "end": 10.98,
+    "text": "Teen: Bina wajah bade cash deposits",
+    "say": "तीन: बिना वजह बड़े cash deposits"
+   },
+   {
+    "start": 10.98,
+    "end": 13.74,
+    "text": "Chaar: Har mahine naye loan credits",
+    "say": "चार: हर महीने नए loan credits"
+   },
+   {
+    "start": 13.74,
+    "end": 16.54,
+    "text": "Aapke statement mein kya hai?",
+    "say": "आपके statement में क्या है? Comment करो।"
+   }
+  ],
+  "caption": "Bank statement mein yeh 4 cheez lender ko darati hain\n\nLender aapka 12 mahine ka bank statement line by line padhta hai. Bounce, mahine ke end pe khaali account, bina explanation ke bade cash deposits, aur baar-baar naye loan credits, yeh chaar sabse pehle nazar aate hain.\n\nAapke statement mein kya hai? Comment karo: 1, 2, 3 ya 4, free credit-pack checklist DM mein bhejenge.\n\n#BankStatement #LoanRejection #BusinessLoan #CIBILScore\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0119-cc-renewal",
+  "type": "reel",
+  "publish_at": "2027-01-19T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0119-cc-renewal/reel.mp4"
+  ],
+  "cover": "media/D0119-cc-renewal/cover.jpg",
+  "topic": "CC limit renewal aa raha hai? 4 tayyari abhi",
+  "alt_text": "List reel: CC limit renewal aa raha hai? 4 tayyari abhi",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "CC limit renewal aa raha hai? 4 tayyari abhi",
+    "say": "सी सी limit renewal आ रहा है? चार तैयारी अभी।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.81,
+    "text": "Ek: Stock statement time pe",
+    "say": "एक: Stock statement time पे"
+   },
+   {
+    "start": 5.81,
+    "end": 8.22,
+    "text": "Do: Limit mein overdue nahi",
+    "say": "दो: Limit में overdue नहीं"
+   },
+   {
+    "start": 8.22,
+    "end": 10.56,
+    "text": "Teen: Financials ready rakho",
+    "say": "तीन: Financials ready रखो"
+   },
+   {
+    "start": 10.56,
+    "end": 12.76,
+    "text": "Chaar: Sales usi account se",
+    "say": "चार: Sales उसी account से"
+   },
+   {
+    "start": 12.76,
+    "end": 15.56,
+    "text": "Aapka renewal kab hai?",
+    "say": "आपका renewal कब है? Comment करो checklist।"
+   }
+  ],
+  "caption": "CC limit renewal aa raha hai? 4 tayyari abhi\n\nCC limit ka renewal last week ka kaam nahi hai. Stock statement time pe do, limit ko overdue mat hone do, latest financials ready rakho, aur sales ka paisa usi account mein aane do. Bank yahi sab dekh ke renew karta hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#CashCredit #CCRenewal #WorkingCapital #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0121-min-due",
+  "type": "reel",
+  "publish_at": "2027-01-21T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0121-min-due/reel.mp4"
+  ],
+  "cover": "media/D0121-min-due/cover.jpg",
+  "topic": "Credit card ka sirf minimum due bharte ho? 4 sach",
+  "alt_text": "List reel: Credit card ka sirf minimum due bharte ho? 4 sach",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Credit card ka sirf minimum due bharte ho? 4 sach",
+    "say": "Credit card का सिर्फ़ minimum due भरते हो? चार सच।"
+   },
+   {
+    "start": 3.4,
+    "end": 6.4,
+    "text": "Ek: Baaki amount pe byaaj lagta rehta hai",
+    "say": "एक: बाकी amount पे ब्याज लगता रहता है"
+   },
+   {
+    "start": 6.4,
+    "end": 8.88,
+    "text": "Do: Zyada use, CIBIL pe asar",
+    "say": "दो: ज़्यादा use, CIBIL पे असर"
+   },
+   {
+    "start": 8.88,
+    "end": 11.43,
+    "text": "Teen: Karz lamba hota jaata hai",
+    "say": "तीन: कर्ज़ लंबा होता जाता है"
+   },
+   {
+    "start": 11.43,
+    "end": 14.43,
+    "text": "Chaar: Sasta loan lekar band karna option",
+    "say": "चार: सस्ता loan लेकर बंद करना option"
+   },
+   {
+    "start": 14.43,
+    "end": 17.23,
+    "text": "Aapke kitne cards hain?",
+    "say": "आपके कितने cards हैं? Comment करो।"
+   }
+  ],
+  "caption": "Credit card ka sirf minimum due bharte ho? 4 sach\n\nMinimum due bharne se card chalu rehta hai, karz band nahi hota. Baaki amount pe byaaj lagta hai, limit ka zyada use credit score pe dikhta hai, aur rollover chalta rehta hai. Total cost dekh ke sasta option chuno.\n\nAapke kitne cards hain? Comment karo: 1, 2 ya 3+, free credit-pack checklist DM mein bhejenge.\n\n#CreditCardDebt #MinimumDue #CIBILScore #PersonalFinance\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0128-vd-4q",
+  "type": "reel",
+  "publish_at": "2027-01-28T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0128-vd-4q/reel.mp4"
+  ],
+  "cover": "media/D0128-vd-4q/cover.jpg",
+  "topic": "Revenue wala startup? Venture debt se pehle 4 sawaal",
+  "alt_text": "List reel: Revenue wala startup? Venture debt se pehle 4 sawaal",
+  "format_test": "B: list",
+  "source": "January v3 list reels (Claude, 27 Dec 2026): scripts/build_motion_reels.py",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Revenue wala startup? Venture debt se pehle 4 sawaal",
+    "say": "Revenue वाला startup? Venture debt से पहले चार सवाल।"
+   },
+   {
+    "start": 3.4,
+    "end": 6.09,
+    "text": "Ek: Haal mein equity round hua?",
+    "say": "एक: हाल में equity round हुआ?"
+   },
+   {
+    "start": 6.09,
+    "end": 8.5,
+    "text": "Do: Runway kitne mahine ka?",
+    "say": "दो: Runway कितने महीने का?"
+   },
+   {
+    "start": 8.5,
+    "end": 10.91,
+    "text": "Teen: Paisa kis kaam ke liye?",
+    "say": "तीन: पैसा किस काम के लिए?"
+   },
+   {
+    "start": 10.91,
+    "end": 13.74,
+    "text": "Chaar: Warrants aur covenants padhe?",
+    "say": "चार: Warrants और covenants पढ़े?"
+   },
+   {
+    "start": 13.74,
+    "end": 16.54,
+    "text": "Aapka startup kis stage pe?",
+    "say": "आपका startup किस stage पे है? Comment करो checklist।"
+   }
+  ],
+  "caption": "Revenue wala startup? Venture debt se pehle 4 sawaal\n\nVenture debt equity ke saath chalta hai, uski jagah nahi. Lender haal ka equity round, runway, paise ka use, aur warrants-covenants ki shartein dekhta hai. Yeh chaar saaf hain toh baat aage badhti hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#VentureDebt #StartupFunding #StartupIndia #DebtFunding\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
  }
 ]

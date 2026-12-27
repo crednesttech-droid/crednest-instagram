@@ -1117,5 +1117,419 @@
     ]
    }
   ]
+ },
+ "D0105-stock-season": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Season se pehle stock? Paisa ke 3 raaste",
+    "hi": [
+     "stock",
+     "3"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "CC limit badhwao",
+    "hi": [
+     "CC"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Supplier se credit days poochho",
+    "hi": [
+     "credit"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Short-term working capital loan",
+    "hi": [
+     "short-term"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aap kaunsa use karte ho?",
+    "sub": "Comment karo: 1, 2 ya 3",
+    "hi": [
+     "kaunsa"
+    ]
+   }
+  ]
+ },
+ "D0107-apna-paisa": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "₹1 crore project loan? Pehle aapka 'apna paisa' dikhao",
+    "hi": [
+     "₹1",
+     "crore",
+     "apna"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Apna hissa kitna lagaya",
+    "hi": [
+     "hissa"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Paisa kahan se aaya, proof",
+    "hi": [
+     "proof"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Bank account mein dikhna chahiye",
+    "hi": [
+     "dikhna"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Udhaar ko apna paisa mat batao",
+    "hi": [
+     "udhaar"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka hissa ready hai?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "hissa"
+    ]
+   }
+  ]
+ },
+ "D0112-march-books": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "31 March ke numbers hi agle loan ki file hain. 4 cheez abhi theek karo",
+    "hi": [
+     "31",
+     "March",
+     "4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Purane debtors saaf karo",
+    "hi": [
+     "debtors"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Stock sahi value pe",
+    "hi": [
+     "stock"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Cash withdrawals kam",
+    "hi": [
+     "cash"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Books aur GST match",
+    "hi": [
+     "match"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapki books ready hain?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "books"
+    ]
+   }
+  ]
+ },
+ "D0114-statement-4": {
+  "series": "LOAN REJECT KYUN?",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Bank statement mein yeh 4 cheez lender ko darati hain",
+    "hi": [
+     "4",
+     "darati"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Cheque ya EMI bounce",
+    "hi": [
+     "bounce"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Month-end pe zero balance",
+    "hi": [
+     "zero"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Bina wajah bade cash deposits",
+    "hi": [
+     "cash"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Har mahine naye loan credits",
+    "hi": [
+     "loan"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapke statement mein kya hai?",
+    "sub": "Comment karo: 1, 2, 3 ya 4",
+    "hi": [
+     "statement"
+    ]
+   }
+  ]
+ },
+ "D0119-cc-renewal": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "CC limit renewal aa raha hai? 4 tayyari abhi",
+    "hi": [
+     "renewal",
+     "4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Stock statement time pe",
+    "hi": [
+     "time"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Limit mein overdue nahi",
+    "hi": [
+     "overdue"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Financials ready rakho",
+    "hi": [
+     "ready"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Sales usi account se",
+    "hi": [
+     "sales"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka renewal kab hai?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "renewal"
+    ]
+   }
+  ]
+ },
+ "D0121-min-due": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Credit card ka sirf minimum due bharte ho? 4 sach",
+    "hi": [
+     "minimum",
+     "4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Baaki amount pe byaaj lagta rehta hai",
+    "hi": [
+     "byaaj"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Zyada use, CIBIL pe asar",
+    "hi": [
+     "CIBIL"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Karz lamba hota jaata hai",
+    "hi": [
+     "lamba"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Sasta loan lekar band karna option",
+    "hi": [
+     "sasta"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapke kitne cards hain?",
+    "sub": "Comment karo: 1, 2 ya 3+",
+    "hi": [
+     "kitne"
+    ]
+   }
+  ]
+ },
+ "D0128-vd-4q": {
+  "series": "STARTUP KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Revenue wala startup? Venture debt se pehle 4 sawaal",
+    "hi": [
+     "venture",
+     "debt",
+     "4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Haal mein equity round hua?",
+    "hi": [
+     "equity"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Runway kitne mahine ka?",
+    "hi": [
+     "runway"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Paisa kis kaam ke liye?",
+    "hi": [
+     "kaam"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Warrants aur covenants padhe?",
+    "hi": [
+     "covenants"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka startup kis stage pe?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "startup"
+    ]
+   }
+  ]
  }
 }
