@@ -5468,7 +5468,7 @@
   "id": "D0112-march-books",
   "type": "reel",
   "publish_at": "2027-01-12T19:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0112-march-books/reel.mp4"
   ],
