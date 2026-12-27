@@ -5654,7 +5654,7 @@
   "id": "D0121-min-due",
   "type": "reel",
   "publish_at": "2027-01-21T19:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0121-min-due/reel.mp4"
   ],
