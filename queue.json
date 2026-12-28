@@ -5773,5 +5773,113 @@
    }
   ],
   "caption": "Revenue wala startup? Venture debt se pehle 4 sawaal\n\nVenture debt equity ke saath chalta hai, uski jagah nahi. Lender haal ka equity round, runway, paise ka use, aur warrants-covenants ki shartein dekhta hai. Yeh chaar saaf hain toh baat aage badhti hai.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#VentureDebt #StartupFunding #StartupIndia #DebtFunding\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "F0115-sankranti-teaser",
+  "type": "story",
+  "publish_at": "2027-01-15T12:50:00+05:30",
+  "media": [
+   "media/F0115-sankranti-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "F0115-sankranti",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0117-app-loans-teaser",
+  "type": "story",
+  "publish_at": "2027-01-17T12:50:00+05:30",
+  "media": [
+   "media/N0117-app-loans-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0117-app-loans",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "N0118-las-teaser",
+  "type": "story",
+  "publish_at": "2027-01-18T12:50:00+05:30",
+  "media": [
+   "media/N0118-las-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "N0118-las",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D29-10lakh-docs-teaser",
+  "type": "story",
+  "publish_at": "2026-12-29T19:50:00+05:30",
+  "media": [
+   "media/D29-10lakh-docs-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D29-10lakh-docs",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D31-newyear-4-teaser",
+  "type": "story",
+  "publish_at": "2026-12-31T19:50:00+05:30",
+  "media": [
+   "media/D31-newyear-4-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D31-newyear-4",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0105-stock-season-teaser",
+  "type": "story",
+  "publish_at": "2027-01-05T19:50:00+05:30",
+  "media": [
+   "media/D0105-stock-season-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0105-stock-season",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0107-apna-paisa-teaser",
+  "type": "story",
+  "publish_at": "2027-01-07T19:50:00+05:30",
+  "media": [
+   "media/D0107-apna-paisa-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0107-apna-paisa",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0112-march-books-teaser",
+  "type": "story",
+  "publish_at": "2027-01-12T19:50:00+05:30",
+  "media": [
+   "media/D0112-march-books-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0112-march-books",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0114-statement-4-teaser",
+  "type": "story",
+  "publish_at": "2027-01-14T19:50:00+05:30",
+  "media": [
+   "media/D0114-statement-4-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0114-statement-4",
+  "source": "auto teaser (scripts/make_teasers.py)"
  }
 ]
