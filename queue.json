@@ -5886,7 +5886,7 @@
   "id": "V01-loanapp-jaal-1",
   "type": "reel",
   "publish_at": "2027-01-02T19:30:00+05:30",
-  "status": "ready",
+  "status": "review",
   "media": [
    "media/V01-loanapp-jaal-1/reel.mp4"
   ],
