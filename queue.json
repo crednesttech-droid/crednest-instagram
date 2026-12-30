@@ -5881,5 +5881,68 @@
   "status": "ready",
   "requires": "D0114-statement-4",
   "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "V01-loanapp-jaal-1",
+  "type": "reel",
+  "publish_at": "2027-01-02T19:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/V01-loanapp-jaal-1/reel.mp4"
+  ],
+  "cover": "media/V01-loanapp-jaal-1/cover.jpg",
+  "topic": "₹5,000 ka loan. 14 din baad ₹9,600?",
+  "format_test": "viral-1: loan-app POV series",
+  "ai_label": true,
+  "alt_text": "Dramatised POV phone story: a ₹5,000 instant loan app loan turns into a ₹9,600 demand in 14 days",
+  "source": "Viral playbook idea #3 (research 30 Dec 2026), Claude",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 4.2,
+    "text": "Paanch hazaar ka loan. Chaudah din baad, nau hazaar chhe sau ki demand.",
+    "say": "पाँच हज़ार का loan। चौदह दिन बाद, नौ हज़ार छह सौ की demand।"
+   },
+   {
+    "start": 4.2,
+    "end": 7.6,
+    "text": "Account mein aaye sirf teen hazaar chaar sau. Baaki fees.",
+    "say": "Account में आए सिर्फ़ तीन हज़ार चार सौ। बाकी fees।"
+   },
+   {
+    "start": 7.6,
+    "end": 11.0,
+    "text": "Saatve din: aaj chhe hazaar bharo.",
+    "say": "सातवें दिन: आज छह हज़ार भरो।"
+   },
+   {
+    "start": 11.0,
+    "end": 14.6,
+    "text": "Paise nahi? Extension lo. Naya due nau hazaar chhe sau.",
+    "say": "पैसे नहीं? Extension लो। नया due नौ हज़ार छह सौ।"
+   },
+   {
+    "start": 14.6,
+    "end": 18.2,
+    "text": "Aur phir... contacts ko messages shuru.",
+    "say": "और फिर... contacts को messages शुरू।"
+   },
+   {
+    "start": 18.2,
+    "end": 22.4,
+    "text": "Part do mein: phans gaye toh kya karein. Kisi dost ko bhejo.",
+    "say": "Part दो में: फँस गए तो क्या करें। किसी दोस्त को भेजो।"
+   }
+  ],
+  "caption": "₹5,000 ka loan. 14 din baad ₹9,600?\n\n₹5,000 approve hua, account mein ₹3,400 aaye, aur 14 din mein demand ₹9,600. Instant loan apps ka yahi chakkar hai: pehle fees kaat lo, phir extension, phir contacts ko messages. Koi app RBI-regulated lender se juda hai ya nahi, yeh RBI ki DLA directory mein check karo. Part 2 mein: phans gaye toh kya karein.\n\nDramatised story, illustrative example. Not a client case or testimonial.\n\nKisi aise dost ko bhejo jo chup-chaap phansa hai. 💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#LoanApps #InstantLoan #LoanAppHarassment #DebtTrap\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
  }
 ]

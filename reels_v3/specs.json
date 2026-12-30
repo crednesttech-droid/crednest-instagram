@@ -1531,5 +1531,174 @@
     ]
    }
   ]
+ },
+ "V01-loanapp-jaal-1": {
+  "series": "LOAN APP KA JAAL · PART 1",
+  "scenes": [
+   {
+    "kind": "phone",
+    "big": "₹5,000 ka loan. 14 din baad ₹9,600?",
+    "hi": [
+     "₹9,600"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "text": "Loan approved: ₹5,000",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "notif",
+      "text": "Credited ₹3,400 (fees ₹1,600 kaata)",
+      "at": 1.4,
+      "title": "Bank"
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "₹5,000 ka loan. 14 din baad ₹9,600?",
+    "hi": [
+     "₹9,600"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "text": "Loan approved: ₹5,000",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "notif",
+      "text": "Credited ₹3,400 (fees ₹1,600 kaata)",
+      "at": 0,
+      "title": "Bank"
+     },
+     {
+      "side": "out",
+      "text": "₹5,000 bola tha, ₹3,400 kyun?",
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "₹5,000 ka loan. 14 din baad ₹9,600?",
+    "hi": [
+     "₹9,600"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "text": "Loan approved: ₹5,000",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "notif",
+      "text": "Credited ₹3,400 (fees ₹1,600 kaata)",
+      "at": 0,
+      "title": "Bank"
+     },
+     {
+      "side": "out",
+      "text": "₹5,000 bola tha, ₹3,400 kyun?",
+      "at": 0
+     },
+     {
+      "side": "notif",
+      "text": "Day 7: aaj ₹6,000 bharo",
+      "at": 0.2,
+      "title": "LoanApp"
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "₹5,000 ka loan. 14 din baad ₹9,600?",
+    "hi": [
+     "₹9,600"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "text": "Loan approved: ₹5,000",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "notif",
+      "text": "Credited ₹3,400 (fees ₹1,600 kaata)",
+      "at": 0,
+      "title": "Bank"
+     },
+     {
+      "side": "out",
+      "text": "₹5,000 bola tha, ₹3,400 kyun?",
+      "at": 0
+     },
+     {
+      "side": "notif",
+      "text": "Day 7: aaj ₹6,000 bharo",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "in",
+      "text": "Extension lo. Naya due ₹9,600",
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "phone",
+    "big": "₹5,000 ka loan. 14 din baad ₹9,600?",
+    "hi": [
+     "₹9,600"
+    ],
+    "bubbles": [
+     {
+      "side": "notif",
+      "text": "Loan approved: ₹5,000",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "notif",
+      "text": "Credited ₹3,400 (fees ₹1,600 kaata)",
+      "at": 0,
+      "title": "Bank"
+     },
+     {
+      "side": "out",
+      "text": "₹5,000 bola tha, ₹3,400 kyun?",
+      "at": 0
+     },
+     {
+      "side": "notif",
+      "text": "Day 7: aaj ₹6,000 bharo",
+      "at": 0,
+      "title": "LoanApp"
+     },
+     {
+      "side": "in",
+      "text": "Extension lo. Naya due ₹9,600",
+      "at": 0
+     },
+     {
+      "side": "notif",
+      "text": "Aapke contacts ko message kar rahe hain…",
+      "at": 0.2,
+      "title": "Unknown"
+     }
+    ]
+   },
+   {
+    "kind": "end",
+    "big": "Part 2: phans gaye toh kya karein?",
+    "sub": "Kisi dost ko bhejo jo chup-chaap phansa hai"
+   }
+  ]
  }
 }
