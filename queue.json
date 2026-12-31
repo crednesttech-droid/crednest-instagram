@@ -6325,7 +6325,7 @@
   "id": "D0111-bank-nbfc",
   "type": "reel",
   "publish_at": "2027-01-11T12:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0111-bank-nbfc/reel.mp4"
   ],
