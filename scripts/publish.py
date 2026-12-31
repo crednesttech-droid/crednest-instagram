@@ -207,6 +207,25 @@ def collaborators_for(it):
         return []
 
 
+def is_ai(it):
+    """True when the post has realistic AI audio or video: Sarvam/TTS voice or an AI actor."""
+    if "ai_label" in it:
+        return bool(it["ai_label"])
+    return "sarvam" in str(it.get("voice", "")).lower() or bool(it.get("voice_scenes"))
+
+
+def container_ai_safe(api, it, p):
+    """Create the container; if Meta rejects is_ai_generated, alert and retry without it so the slot is not lost."""
+    try:
+        return api.container(**p)
+    except Exception as e:
+        if "is_ai_generated" not in p:
+            raise
+        alert(f"{it['id']}: AI label refused ({e}); posted WITHOUT the AI info label, add it in the app")
+        q = dict(p); q.pop("is_ai_generated")
+        return api.container(**q)
+
+
 def publish_item(api, it):
     for m in it["media"] + ([it["cover"]] if it.get("cover") else []):
         if not reachable(url_for(m)):
@@ -223,15 +242,16 @@ def publish_item(api, it):
     elif t == "reel":
         p = dict(video_url=url_for(it["media"][0]), media_type="REELS", caption=cap, share_to_feed="true")
         if it.get("cover"): p["cover_url"] = url_for(it["cover"])
+        if is_ai(it): p["is_ai_generated"] = "true"   # Meta AI info label (required for realistic AI voice/video)
         collab = collaborators_for(it)
         if collab:
             try:
                 cid = api.container(**p, collaborators=json.dumps(collab))
             except Exception as e:   # never lose the slot over a collab invite
                 alert(f"{it['id']}: collab invite to {', '.join(collab)} refused ({e}); posted without it")
-                cid = api.container(**p)
+                cid = container_ai_safe(api, it, p)
         else:
-            cid = api.container(**p)
+            cid = container_ai_safe(api, it, p)
     elif t == "carousel":
         kids = []
         for m in it["media"]:
