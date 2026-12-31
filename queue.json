@@ -5959,7 +5959,7 @@
   "id": "D0103-gst-bank",
   "type": "reel",
   "publish_at": "2027-01-03T12:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0103-gst-bank/reel.mp4"
   ],
