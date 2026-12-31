@@ -6491,5 +6491,125 @@
    }
   ],
   "caption": "CC aur OD ek nahi hain. 3 farak\n\nCash credit stock aur debtors ke against milta hai aur regular stock statement maangta hai. Overdraft aam taur pe property, deposit ya aapke profile pe hota hai. Dono ko usi kaam ke liye use karo jiske liye bane hain.\n\nAapke paas kaunsi limit hai? Comment karo: CC ya OD, free credit-pack checklist DM mein bhejenge.\n\n#CashCredit #Overdraft #WorkingCapital #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "V01-loanapp-jaal-1-teaser",
+  "type": "story",
+  "publish_at": "2027-01-02T19:50:00+05:30",
+  "media": [
+   "media/V01-loanapp-jaal-1-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "V01-loanapp-jaal-1",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0103-gst-bank-teaser",
+  "type": "story",
+  "publish_at": "2027-01-03T12:50:00+05:30",
+  "media": [
+   "media/D0103-gst-bank-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0103-gst-bank",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0104-year-end-teaser",
+  "type": "story",
+  "publish_at": "2027-01-04T12:50:00+05:30",
+  "media": [
+   "media/D0104-year-end-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0104-year-end",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0106-old-file-teaser",
+  "type": "story",
+  "publish_at": "2027-01-06T12:50:00+05:30",
+  "media": [
+   "media/D0106-old-file-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0106-old-file",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0108-machine-teaser",
+  "type": "story",
+  "publish_at": "2027-01-08T12:50:00+05:30",
+  "media": [
+   "media/D0108-machine-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0108-machine",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0109-collections-teaser",
+  "type": "story",
+  "publish_at": "2027-01-09T12:50:00+05:30",
+  "media": [
+   "media/D0109-collections-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0109-collections",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0110-wc-teaser",
+  "type": "story",
+  "publish_at": "2027-01-10T12:50:00+05:30",
+  "media": [
+   "media/D0110-wc-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0110-wc",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0111-bank-nbfc-teaser",
+  "type": "story",
+  "publish_at": "2027-01-11T12:50:00+05:30",
+  "media": [
+   "media/D0111-bank-nbfc-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0111-bank-nbfc",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0113-mismatch-teaser",
+  "type": "story",
+  "publish_at": "2027-01-13T12:50:00+05:30",
+  "media": [
+   "media/D0113-mismatch-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0113-mismatch",
+  "source": "auto teaser (scripts/make_teasers.py)"
+ },
+ {
+  "id": "D0116-cc-od-teaser",
+  "type": "story",
+  "publish_at": "2027-01-16T12:50:00+05:30",
+  "media": [
+   "media/D0116-cc-od-teaser/01.jpg"
+  ],
+  "caption": "",
+  "status": "ready",
+  "requires": "D0116-cc-od",
+  "source": "auto teaser (scripts/make_teasers.py)"
  }
 ]
