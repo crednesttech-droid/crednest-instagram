@@ -1700,5 +1700,497 @@
     "sub": "Kisi dost ko bhejo jo chup-chaap phansa hai"
    }
   ]
+ },
+ "D0103-gst-bank": {
+  "series": "LOAN REJECT KYUN?",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "GST ₹2 crore, bank mein ₹1.4 crore? Lender yeh 3 poochega",
+    "hi": [
+     "₹2",
+     "₹1.4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "GST turnover kitna",
+    "hi": [
+     "GST"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Bank credits kitne",
+    "hi": [
+     "bank"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Books ki sales kitni",
+    "hi": [
+     "books"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapke teeno match karte hain?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "match"
+    ]
+   }
+  ]
+ },
+ "D0104-year-end": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "31 March se pehle 5 loan sawaal",
+    "hi": [
+     "31",
+     "5"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Renewal kab hai?",
+    "hi": [
+     "renewal"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Limit poori bhari hai?",
+    "hi": [
+     "bhari"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Koi overdue?",
+    "hi": [
+     "overdue"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Agle saal kitna capital?",
+    "hi": [
+     "capital"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "5",
+    "big": "Books aur banking match?",
+    "hi": [
+     "match"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Kitne ka jawab haan hai?",
+    "sub": "Comment karo: 0 se 5",
+    "hi": [
+     "haan"
+    ]
+   }
+  ]
+ },
+ "D0106-old-file": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Naya saal, naya loan? Pehle purani file ke 3 kaam",
+    "hi": [
+     "3"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Overdue band karo",
+    "hi": [
+     "overdue"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Financials aur GST up to date",
+    "hi": [
+     "GST"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Saari EMIs ki list",
+    "hi": [
+     "list"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapki file ready hai?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "ready"
+    ]
+   }
+  ]
+ },
+ "D0108-machine": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "₹50 lakh ki machine: loan ya lease? 4 farak",
+    "hi": [
+     "₹50",
+     "lakh",
+     "4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Maalik kaun",
+    "hi": [
+     "maalik"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Shuru mein kitna cash",
+    "hi": [
+     "cash"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Tax treatment",
+    "hi": [
+     "tax"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Term ke end pe kya",
+    "hi": [
+     "end"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aap kya chunoge?",
+    "sub": "Comment karo: LOAN ya LEASE",
+    "hi": [
+     "chunoge"
+    ]
+   }
+  ]
+ },
+ "D0109-collections": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Payment 60 din late, EMI fixed? 3 kaam abhi",
+    "hi": [
+     "60",
+     "3"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Due date se pehle bank ko batao",
+    "hi": [
+     "pehle"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Delay ka proof dikhao",
+    "hi": [
+     "proof"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Practical plan do",
+    "hi": [
+     "plan"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapke kitne din atke hain?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "atke"
+    ]
+   }
+  ]
+ },
+ "D0110-wc": {
+  "series": "BUSINESS KA PAISA",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Working capital limit kaise banti hai? 4 number",
+    "hi": [
+     "4"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Stock kitne din",
+    "hi": [
+     "stock"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Debtors kitne din",
+    "hi": [
+     "debtors"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Creditors kitne din",
+    "hi": [
+     "creditors"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "num": "4",
+    "big": "Minus aapka margin",
+    "hi": [
+     "margin"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapka cycle kitne din ka?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "cycle"
+    ]
+   }
+  ]
+ },
+ "D0111-bank-nbfc": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Bank ya NBFC? 3 farak jo EMI badalte hain",
+    "hi": [
+     "3"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Documentation",
+    "hi": [
+     "documentation"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Kitna time",
+    "hi": [
+     "time"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Total cost",
+    "hi": [
+     "cost"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapne kahan se liya?",
+    "sub": "Comment karo: BANK ya NBFC",
+    "hi": [
+     "kahan"
+    ]
+   }
+  ]
+ },
+ "D0113-mismatch": {
+  "series": "LOAN REJECT KYUN?",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "6 mahine ka loan, 10 saal ki machine? Yahi galti",
+    "hi": [
+     "6",
+     "10"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "Asset ke liye term loan",
+    "hi": [
+     "term"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "Stock ke liye working capital",
+    "hi": [
+     "stock"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "Tenure = asset ki life",
+    "hi": [
+     "life"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapne kaunsa liya?",
+    "sub": "Comment karo CHECKLIST",
+    "hi": [
+     "kaunsa"
+    ]
+   }
+  ]
+ },
+ "D0116-cc-od": {
+  "series": "MYTH YA SACH",
+  "scenes": [
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "CC aur OD ek nahi hain. 3 farak",
+    "hi": [
+     "3"
+    ],
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "bg": "lime",
+    "num": "1",
+    "big": "CC: stock aur debtors pe",
+    "hi": [
+     "stock"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "forest",
+    "num": "2",
+    "big": "OD: property ya FD pe",
+    "hi": [
+     "FD"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "paper",
+    "num": "3",
+    "big": "CC mein monthly stock statement",
+    "hi": [
+     "monthly"
+    ]
+   },
+   {
+    "kind": "list",
+    "bg": "ink",
+    "big": "Aapke paas kaunsi limit hai?",
+    "sub": "Comment karo: CC ya OD",
+    "hi": [
+     "limit"
+    ]
+   }
+  ]
  }
 }

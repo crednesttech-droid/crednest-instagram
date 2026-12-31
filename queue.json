@@ -2727,8 +2727,9 @@
    "media/N0103-gst-bank/03.jpg",
    "media/N0103-gst-bank/04.jpg"
   ],
-  "status": "ready",
-  "alt_text": "4-slide carousel on lime: “GST returns vs bank statement: how lenders read both”. Slides cover GST turnover; Bank credits; Books; Cash sales; Multiple accounts; Timing."
+  "status": "hold",
+  "alt_text": "4-slide carousel on lime: “GST returns vs bank statement: how lenders read both”. Slides cover GST turnover; Bank credits; Books; Cash sales; Multiple accounts; Timing.",
+  "hold_reason": "replaced by list reel D0103-gst-bank"
  },
  {
   "id": "N0104-year-end",
@@ -2743,8 +2744,9 @@
    "media/N0104-year-end/03.jpg",
    "media/N0104-year-end/04.jpg"
   ],
-  "status": "ready",
-  "alt_text": "4-slide carousel on paper: “Year-end review: 5 loan questions before 31 March”. Slides cover Which loans renew this year?; Is any limit fully used?; Any overdues?; Will new capital be needed?; Do the books match the bank?."
+  "status": "hold",
+  "alt_text": "4-slide carousel on paper: “Year-end review: 5 loan questions before 31 March”. Slides cover Which loans renew this year?; Is any limit fully used?; Any overdues?; Will new capital be needed?; Do the books match the bank?.",
+  "hold_reason": "replaced by list reel D0104-year-end"
  },
  {
   "id": "N0105-inventory",
@@ -2804,8 +2806,9 @@
   "media": [
    "media/N0106-old-file/01.jpg"
   ],
-  "status": "ready",
-  "alt_text": "Branded card on dark: “New year, new loan? Fix the old file first.” with three points: Close or explain overdues; Update financials and GST; List every running EMI."
+  "status": "hold",
+  "alt_text": "Branded card on dark: “New year, new loan? Fix the old file first.” with three points: Close or explain overdues; Update financials and GST; List every running EMI.",
+  "hold_reason": "replaced by list reel D0106-old-file"
  },
  {
   "id": "N0106-old-file-story",
@@ -2817,8 +2820,7 @@
   "caption": "",
   "topic": "New year, new loan? Fix the old file first.",
   "status": "ready",
-  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
-  "requires": "N0106-old-file"
+  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)"
  },
  {
   "id": "N0107-promoter",
@@ -2881,8 +2883,9 @@
    "media/N0108-machinery/03.jpg",
    "media/N0108-machinery/04.jpg"
   ],
-  "status": "ready",
-  "alt_text": "4-slide carousel on lime: “Machinery loan or lease? 4 points to compare”. Slides cover Upfront cash; Ownership; Tax treatment; End of term; Useful life of the machine; Technology change."
+  "status": "hold",
+  "alt_text": "4-slide carousel on lime: “Machinery loan or lease? 4 points to compare”. Slides cover Upfront cash; Ownership; Tax treatment; End of term; Useful life of the machine; Technology change.",
+  "hold_reason": "replaced by list reel D0108-machine"
  },
  {
   "id": "N0109-collections",
@@ -2894,8 +2897,9 @@
   "media": [
    "media/N0109-collections/01.jpg"
   ],
-  "status": "ready",
-  "alt_text": "Branded card on paper: “Collections slow, EMI fixed? Talk early.” with three points: Show the collection delay; Propose a realistic plan; Ask before the due date."
+  "status": "hold",
+  "alt_text": "Branded card on paper: “Collections slow, EMI fixed? Talk early.” with three points: Show the collection delay; Propose a realistic plan; Ask before the due date.",
+  "hold_reason": "replaced by list reel D0109-collections"
  },
  {
   "id": "N0109-collections-story",
@@ -2907,8 +2911,7 @@
   "caption": "",
   "topic": "Collections slow, EMI fixed? Talk early.",
   "status": "ready",
-  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
-  "requires": "N0109-collections"
+  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)"
  },
  {
   "id": "N0110-wc-sizing",
@@ -2923,8 +2926,9 @@
    "media/N0110-wc-sizing/03.jpg",
    "media/N0110-wc-sizing/04.jpg"
   ],
-  "status": "ready",
-  "alt_text": "4-slide carousel on dark: “Working capital limit: how banks size it”. Slides cover Stock holding; Debtor days; Creditor days; Your margin; Turnover or cycle method; Drawing power."
+  "status": "hold",
+  "alt_text": "4-slide carousel on dark: “Working capital limit: how banks size it”. Slides cover Stock holding; Debtor days; Creditor days; Your margin; Turnover or cycle method; Drawing power.",
+  "hold_reason": "replaced by list reel D0110-wc"
  },
  {
   "id": "N0111-bank-nbfc",
@@ -2939,8 +2943,9 @@
    "media/N0111-bank-nbfc/03.jpg",
    "media/N0111-bank-nbfc/04.jpg"
   ],
-  "status": "ready",
-  "alt_text": "4-slide carousel on lime: “Bank or NBFC: how the process differs”. Slides cover Documentation-heavy; Often priced lower; Longer timelines; Flexible on some criteria; Often faster; Pricing varies."
+  "status": "hold",
+  "alt_text": "4-slide carousel on lime: “Bank or NBFC: how the process differs”. Slides cover Documentation-heavy; Often priced lower; Longer timelines; Flexible on some criteria; Often faster; Pricing varies.",
+  "hold_reason": "replaced by list reel D0111-bank-nbfc"
  },
  {
   "id": "N0112-march-numbers",
@@ -3000,8 +3005,9 @@
   "media": [
    "media/N0113-mismatch/01.jpg"
   ],
-  "status": "ready",
-  "alt_text": "Branded card on paper: “Short loan for a long asset? That's the mismatch.” with three points: Match tenure to asset life; Keep working capital for stock and debtors; Use term loans for assets."
+  "status": "hold",
+  "alt_text": "Branded card on paper: “Short loan for a long asset? That's the mismatch.” with three points: Match tenure to asset life; Keep working capital for stock and debtors; Use term loans for assets.",
+  "hold_reason": "replaced by list reel D0113-mismatch"
  },
  {
   "id": "N0113-mismatch-story",
@@ -3013,8 +3019,7 @@
   "caption": "",
   "topic": "Short loan for a long asset? That's the mismatch.",
   "status": "ready",
-  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
-  "requires": "N0113-mismatch"
+  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)"
  },
  {
   "id": "N0114-bank-statement",
@@ -3116,8 +3121,9 @@
   "media": [
    "media/N0116-cc-od/01.jpg"
   ],
-  "status": "ready",
-  "alt_text": "Branded card on dark: “Cash credit or overdraft? Two different limits.” with three points: Cash credit: against stock and debtors; Overdraft: against property, FD or profile; Each has its own reporting."
+  "status": "hold",
+  "alt_text": "Branded card on dark: “Cash credit or overdraft? Two different limits.” with three points: Cash credit: against stock and debtors; Overdraft: against property, FD or profile; Each has its own reporting.",
+  "hold_reason": "replaced by list reel D0116-cc-od"
  },
  {
   "id": "N0116-cc-od-story",
@@ -3129,8 +3135,7 @@
   "caption": "",
   "topic": "Cash credit or overdraft? Two different limits.",
   "status": "ready",
-  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)",
-  "requires": "N0116-cc-od"
+  "source": "Dec-Jan calendar (Claude, 8 Nov 2026)"
  },
  {
   "id": "N0117-app-loans",
@@ -5078,9 +5083,10 @@
    "media/N0103-gst-bank-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N0103-gst-bank",
-  "source": "auto teaser (scripts/make_teasers.py)"
+  "source": "auto teaser (scripts/make_teasers.py)",
+  "hold_reason": "teaser of replaced post"
  },
  {
   "id": "N0104-year-end-teaser",
@@ -5090,9 +5096,10 @@
    "media/N0104-year-end-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N0104-year-end",
-  "source": "auto teaser (scripts/make_teasers.py)"
+  "source": "auto teaser (scripts/make_teasers.py)",
+  "hold_reason": "teaser of replaced post"
  },
  {
   "id": "D15-advance-tax-pov-teaser",
@@ -5126,9 +5133,10 @@
    "media/N0108-machinery-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N0108-machinery",
-  "source": "auto teaser (scripts/make_teasers.py)"
+  "source": "auto teaser (scripts/make_teasers.py)",
+  "hold_reason": "teaser of replaced post"
  },
  {
   "id": "N0110-wc-sizing-teaser",
@@ -5138,9 +5146,10 @@
    "media/N0110-wc-sizing-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N0110-wc-sizing",
-  "source": "auto teaser (scripts/make_teasers.py)"
+  "source": "auto teaser (scripts/make_teasers.py)",
+  "hold_reason": "teaser of replaced post"
  },
  {
   "id": "N0111-bank-nbfc-teaser",
@@ -5150,9 +5159,10 @@
    "media/N0111-bank-nbfc-teaser/01.jpg"
   ],
   "caption": "",
-  "status": "ready",
+  "status": "hold",
   "requires": "N0111-bank-nbfc",
-  "source": "auto teaser (scripts/make_teasers.py)"
+  "source": "auto teaser (scripts/make_teasers.py)",
+  "hold_reason": "teaser of replaced post"
  },
  {
   "type": "reel",
@@ -5944,5 +5954,542 @@
    }
   ],
   "caption": "₹5,000 ka loan. 14 din baad ₹9,600?\n\n₹5,000 approve hua, account mein ₹3,400 aaye, aur 14 din mein demand ₹9,600. Instant loan apps ka yahi chakkar hai: pehle fees kaat lo, phir extension, phir contacts ko messages. Koi app RBI-regulated lender se juda hai ya nahi, yeh RBI ki DLA directory mein check karo. Part 2 mein: phans gaye toh kya karein.\n\nDramatised story, illustrative example. Not a client case or testimonial.\n\nKisi aise dost ko bhejo jo chup-chaap phansa hai. 💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#LoanApps #InstantLoan #LoanAppHarassment #DebtTrap\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0103-gst-bank",
+  "type": "reel",
+  "publish_at": "2027-01-03T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0103-gst-bank/reel.mp4"
+  ],
+  "cover": "media/D0103-gst-bank/cover.jpg",
+  "topic": "GST ₹2 crore, bank mein ₹1.4 crore? Lender yeh 3 poochega",
+  "alt_text": "List reel: GST ₹2 crore, bank mein ₹1.4 crore? Lender yeh 3 poochega",
+  "format_test": "B: list",
+  "replaces": "N0103-gst-bank",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "GST ₹2 crore, bank mein ₹1.4 crore? Lender yeh 3 poochega",
+    "say": "GST दो करोड़, bank में एक दशमलव चार करोड़? Lender यह तीन पूछेगा।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.46,
+    "text": "Ek: GST turnover kitna",
+    "say": "एक: GST turnover कितना"
+   },
+   {
+    "start": 5.46,
+    "end": 7.52,
+    "text": "Do: Bank credits kitne",
+    "say": "दो: Bank credits कितने"
+   },
+   {
+    "start": 7.52,
+    "end": 9.72,
+    "text": "Teen: Books ki sales kitni",
+    "say": "तीन: Books की sales कितनी"
+   },
+   {
+    "start": 9.72,
+    "end": 12.52,
+    "text": "Aapke teeno match karte hain?",
+    "say": "आपके तीनों match करते हैं? Comment करो checklist।"
+   }
+  ],
+  "caption": "GST ₹2 crore, bank mein ₹1.4 crore? Lender yeh 3 poochega\n\nLender GST turnover, bank credits aur books ki sales teeno milata hai. Cash sales, kai bank accounts aur timing se gap aata hai. Lender ke poochne se pehle reconcile karo aur explain karne ke liye taiyaar raho. Numbers sirf example hain.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#GST #BankStatement #BusinessLoan #MSMELoan\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0104-year-end",
+  "type": "reel",
+  "publish_at": "2027-01-04T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0104-year-end/reel.mp4"
+  ],
+  "cover": "media/D0104-year-end/cover.jpg",
+  "topic": "31 March se pehle 5 loan sawaal",
+  "alt_text": "List reel: 31 March se pehle 5 loan sawaal",
+  "format_test": "B: list",
+  "replaces": "N0104-year-end",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "31 March se pehle 5 loan sawaal",
+    "say": "इकत्तीस March से पहले पाँच loan सवाल।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.4,
+    "text": "Ek: Renewal kab hai?",
+    "say": "एक: Renewal कब है?"
+   },
+   {
+    "start": 5.4,
+    "end": 7.74,
+    "text": "Do: Limit poori bhari hai?",
+    "say": "दो: Limit पूरी भरी है?"
+   },
+   {
+    "start": 7.74,
+    "end": 9.74,
+    "text": "Teen: Koi overdue?",
+    "say": "तीन: कोई overdue?"
+   },
+   {
+    "start": 9.74,
+    "end": 12.22,
+    "text": "Chaar: Agle saal kitna capital?",
+    "say": "चार: अगले साल कितना capital?"
+   },
+   {
+    "start": 12.22,
+    "end": 14.7,
+    "text": "Paanch: Books aur banking match?",
+    "say": "पाँच: Books और banking match?"
+   },
+   {
+    "start": 14.7,
+    "end": 17.5,
+    "text": "Kitne ka jawab haan hai?",
+    "say": "कितने का जवाब हाँ है? Comment करो।"
+   }
+  ],
+  "caption": "31 March se pehle 5 loan sawaal\n\n31 March mein 3 mahine bache hain. Renewals, poori bhari hui limits, overdues, aane wali capital ki zaroorat, aur books vs banking ka match, yeh paanch abhi check karo.\n\nKitne ka jawab haan hai? Comment karo: 0 se 5, free credit-pack checklist DM mein bhejenge.\n\n#YearEnd #WorkingCapital #MSME #BusinessLoan\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0106-old-file",
+  "type": "reel",
+  "publish_at": "2027-01-06T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0106-old-file/reel.mp4"
+  ],
+  "cover": "media/D0106-old-file/cover.jpg",
+  "topic": "Naya saal, naya loan? Pehle purani file ke 3 kaam",
+  "alt_text": "List reel: Naya saal, naya loan? Pehle purani file ke 3 kaam",
+  "format_test": "B: list",
+  "replaces": "N0106-old-file",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Naya saal, naya loan? Pehle purani file ke 3 kaam",
+    "say": "नया साल, नया loan? पहले पुरानी file के तीन काम।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.4,
+    "text": "Ek: Overdue band karo",
+    "say": "एक: Overdue बंद करो"
+   },
+   {
+    "start": 5.4,
+    "end": 8.23,
+    "text": "Do: Financials aur GST up to date",
+    "say": "दो: Financials और GST up to date"
+   },
+   {
+    "start": 8.23,
+    "end": 10.29,
+    "text": "Teen: Saari EMIs ki list",
+    "say": "तीन: सारी EMIs की list"
+   },
+   {
+    "start": 10.29,
+    "end": 13.09,
+    "text": "Aapki file ready hai?",
+    "say": "आपकी file ready है? Comment करो checklist।"
+   }
+  ],
+  "caption": "Naya saal, naya loan? Pehle purani file ke 3 kaam\n\nNaye loan se pehle purani file theek karo: overdues band karo ya explain karo, financials aur GST filings up to date karo, aur har chalti EMI ki list banao.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#BusinessLoan #CreditFile #MSMELoan #CIBILScore\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0108-machine",
+  "type": "reel",
+  "publish_at": "2027-01-08T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0108-machine/reel.mp4"
+  ],
+  "cover": "media/D0108-machine/cover.jpg",
+  "topic": "₹50 lakh ki machine: loan ya lease? 4 farak",
+  "alt_text": "List reel: ₹50 lakh ki machine: loan ya lease? 4 farak",
+  "format_test": "B: list",
+  "replaces": "N0108-machinery",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "₹50 lakh ki machine: loan ya lease? 4 farak",
+    "say": "पचास लाख की machine: loan या lease? चार फ़र्क।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.4,
+    "text": "Ek: Maalik kaun",
+    "say": "एक: मालिक कौन"
+   },
+   {
+    "start": 5.4,
+    "end": 7.67,
+    "text": "Do: Shuru mein kitna cash",
+    "say": "दो: शुरू में कितना cash"
+   },
+   {
+    "start": 7.67,
+    "end": 9.67,
+    "text": "Teen: Tax treatment",
+    "say": "तीन: Tax treatment"
+   },
+   {
+    "start": 9.67,
+    "end": 11.73,
+    "text": "Chaar: Term ke end pe kya",
+    "say": "चार: Term के end पे क्या"
+   },
+   {
+    "start": 11.73,
+    "end": 14.53,
+    "text": "Aap kya chunoge?",
+    "say": "आप क्या चुनोगे? Comment करो।"
+   }
+  ],
+  "caption": "₹50 lakh ki machine: loan ya lease? 4 farak\n\nMachinery loan mein machine aapki, par shuru mein margin dena padta hai. Lease mein machine use karte ho, maalik nahi bante. Machine ki poori life ke hisaab se upfront cash, ownership, tax treatment aur term ke end ke options compare karo. Numbers sirf example hain.\n\nAap kya chunoge? Comment karo: LOAN ya LEASE, free credit-pack checklist DM mein bhejenge.\n\n#MachineryLoan #EquipmentLease #MSME #ManufacturingIndia\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0109-collections",
+  "type": "reel",
+  "publish_at": "2027-01-09T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0109-collections/reel.mp4"
+  ],
+  "cover": "media/D0109-collections/cover.jpg",
+  "topic": "Payment 60 din late, EMI fixed? 3 kaam abhi",
+  "alt_text": "List reel: Payment 60 din late, EMI fixed? 3 kaam abhi",
+  "format_test": "B: list",
+  "replaces": "N0109-collections",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Payment 60 din late, EMI fixed? 3 kaam abhi",
+    "say": "Payment साठ दिन late, EMI fixed? तीन काम अभी।"
+   },
+   {
+    "start": 3.4,
+    "end": 6.37,
+    "text": "Ek: Due date se pehle bank ko batao",
+    "say": "एक: Due date से पहले bank को बताओ"
+   },
+   {
+    "start": 6.37,
+    "end": 8.64,
+    "text": "Do: Delay ka proof dikhao",
+    "say": "दो: Delay का proof दिखाओ"
+   },
+   {
+    "start": 8.64,
+    "end": 10.64,
+    "text": "Teen: Practical plan do",
+    "say": "तीन: Practical plan दो"
+   },
+   {
+    "start": 10.64,
+    "end": 13.44,
+    "text": "Aapke kitne din atke hain?",
+    "say": "आपके कितने दिन अटके हैं? Comment करो checklist।"
+   }
+  ],
+  "caption": "Payment 60 din late, EMI fixed? 3 kaam abhi\n\nCollection slow ho aur EMI fixed? Due date se pehle lender se baat karo. Delay dikhao aur ek practical plan rakho. Account overdue hone ke baad options kam ho jaate hain. Numbers sirf example hain.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#EMI #CashFlow #MSME #LoanRestructuring\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0110-wc",
+  "type": "reel",
+  "publish_at": "2027-01-10T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0110-wc/reel.mp4"
+  ],
+  "cover": "media/D0110-wc/cover.jpg",
+  "topic": "Working capital limit kaise banti hai? 4 number",
+  "alt_text": "List reel: Working capital limit kaise banti hai? 4 number",
+  "format_test": "B: list",
+  "replaces": "N0110-wc-sizing",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Working capital limit kaise banti hai? 4 number",
+    "say": "Working capital limit कैसे बनती है? चार number।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.4,
+    "text": "Ek: Stock kitne din",
+    "say": "एक: Stock कितने दिन"
+   },
+   {
+    "start": 5.4,
+    "end": 7.4,
+    "text": "Do: Debtors kitne din",
+    "say": "दो: Debtors कितने दिन"
+   },
+   {
+    "start": 7.4,
+    "end": 9.53,
+    "text": "Teen: Creditors kitne din",
+    "say": "तीन: Creditors कितने दिन"
+   },
+   {
+    "start": 9.53,
+    "end": 11.59,
+    "text": "Chaar: Minus aapka margin",
+    "say": "चार: Minus आपका margin"
+   },
+   {
+    "start": 11.59,
+    "end": 14.39,
+    "text": "Aapka cycle kitne din ka?",
+    "say": "आपका cycle कितने दिन का? Comment करो checklist।"
+   }
+  ],
+  "caption": "Working capital limit kaise banti hai? 4 number\n\nBank working capital limit aapke operating cycle se nikalta hai: stock kitne din, debtors kitne din, creditors kitne din, minus aapka margin. Phir har mahine drawing power lagta hai.\n\nWhatsApp \"Hi\" to +91 98199 99057.\n\n#WorkingCapital #CashCredit #MSMELoan #BusinessLoan\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0111-bank-nbfc",
+  "type": "reel",
+  "publish_at": "2027-01-11T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0111-bank-nbfc/reel.mp4"
+  ],
+  "cover": "media/D0111-bank-nbfc/cover.jpg",
+  "topic": "Bank ya NBFC? 3 farak jo EMI badalte hain",
+  "alt_text": "List reel: Bank ya NBFC? 3 farak jo EMI badalte hain",
+  "format_test": "B: list",
+  "replaces": "N0111-bank-nbfc",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Bank ya NBFC? 3 farak jo EMI badalte hain",
+    "say": "Bank या NBFC? तीन फ़र्क जो EMI बदलते हैं।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.4,
+    "text": "Ek: Documentation",
+    "say": "एक: Documentation"
+   },
+   {
+    "start": 5.4,
+    "end": 7.4,
+    "text": "Do: Kitna time",
+    "say": "दो: कितना time"
+   },
+   {
+    "start": 7.4,
+    "end": 9.4,
+    "text": "Teen: Total cost",
+    "say": "तीन: Total cost"
+   },
+   {
+    "start": 9.4,
+    "end": 12.2,
+    "text": "Aapne kahan se liya?",
+    "say": "आपने कहाँ से लिया? Comment करो।"
+   }
+  ],
+  "caption": "Bank ya NBFC? 3 farak jo EMI badalte hain\n\nBank aur NBFC alag tarike se assess karte hain. Bank mein documentation zyada aur time lamba ho sakta hai; NBFC kuch criteria pe jaldi aur flexible ho sakta hai. Pricing alag hoti hai, isliye total cost compare karo.\n\nAapne kahan se liya? Comment karo: BANK ya NBFC, free credit-pack checklist DM mein bhejenge.\n\n#BankVsNBFC #BusinessLoan #MSMELoan #NBFC\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0113-mismatch",
+  "type": "reel",
+  "publish_at": "2027-01-13T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0113-mismatch/reel.mp4"
+  ],
+  "cover": "media/D0113-mismatch/cover.jpg",
+  "topic": "6 mahine ka loan, 10 saal ki machine? Yahi galti",
+  "alt_text": "List reel: 6 mahine ka loan, 10 saal ki machine? Yahi galti",
+  "format_test": "B: list",
+  "replaces": "N0113-mismatch",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "6 mahine ka loan, 10 saal ki machine? Yahi galti",
+    "say": "छह महीने का loan, दस साल की machine? यही गलती।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.81,
+    "text": "Ek: Asset ke liye term loan",
+    "say": "एक: Asset के लिए term loan"
+   },
+   {
+    "start": 5.81,
+    "end": 8.64,
+    "text": "Do: Stock ke liye working capital",
+    "say": "दो: Stock के लिए working capital"
+   },
+   {
+    "start": 8.64,
+    "end": 10.98,
+    "text": "Teen: Tenure = asset ki life",
+    "say": "तीन: Tenure बराबर asset की life"
+   },
+   {
+    "start": 10.98,
+    "end": 13.78,
+    "text": "Aapne kaunsa liya?",
+    "say": "आपने कौनसा लिया? Comment करो checklist।"
+   }
+  ],
+  "caption": "6 mahine ka loan, 10 saal ki machine? Yahi galti\n\nShort-term paisa long-term asset mein lagaoge toh har saal cash flow dabega. Tenure ko asset ki life se match karo: asset ke liye term loan, stock aur debtors ke liye working capital. Numbers sirf example hain.\n\n💬 Comment CHECKLIST — free credit-pack checklist DM mein bhejenge.\n\n#TermLoan #WorkingCapital #CashFlow #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
+ },
+ {
+  "id": "D0116-cc-od",
+  "type": "reel",
+  "publish_at": "2027-01-16T12:30:00+05:30",
+  "status": "needs_voice",
+  "media": [
+   "media/D0116-cc-od/reel.mp4"
+  ],
+  "cover": "media/D0116-cc-od/cover.jpg",
+  "topic": "CC aur OD ek nahi hain. 3 farak",
+  "alt_text": "List reel: CC aur OD ek nahi hain. 3 farak",
+  "format_test": "B: list",
+  "replaces": "N0116-cc-od",
+  "source": "Carousel→list reel swap (Claude, 31 Dec 2026)",
+  "voice": "sarvam bulbul:v3 shubh",
+  "voice_speaker": "shubh",
+  "voice_model": "bulbul:v3",
+  "voice_lang": "hi-IN",
+  "voice_pace": 1.12,
+  "voice_temperature": 0.85,
+  "voice_fx": "punchy",
+  "music_db": -16,
+  "audio": "voice -14 LUFS + ducked music bed",
+  "voice_scenes": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "CC aur OD ek nahi hain. 3 farak",
+    "say": "CC और OD एक नहीं हैं। तीन फ़र्क।"
+   },
+   {
+    "start": 3.4,
+    "end": 5.88,
+    "text": "Ek: CC: stock aur debtors pe",
+    "say": "एक: CC: stock और debtors पे"
+   },
+   {
+    "start": 5.88,
+    "end": 8.15,
+    "text": "Do: OD: property ya FD pe",
+    "say": "दो: OD: property या FD पे"
+   },
+   {
+    "start": 8.15,
+    "end": 11.12,
+    "text": "Teen: CC mein monthly stock statement",
+    "say": "तीन: CC में monthly stock statement"
+   },
+   {
+    "start": 11.12,
+    "end": 13.92,
+    "text": "Aapke paas kaunsi limit hai?",
+    "say": "आपके पास कौनसी limit है? Comment करो।"
+   }
+  ],
+  "caption": "CC aur OD ek nahi hain. 3 farak\n\nCash credit stock aur debtors ke against milta hai aur regular stock statement maangta hai. Overdraft aam taur pe property, deposit ya aapke profile pe hota hai. Dono ko usi kaam ke liye use karo jiske liye bane hain.\n\nAapke paas kaunsi limit hai? Comment karo: CC ya OD, free credit-pack checklist DM mein bhejenge.\n\n#CashCredit #Overdraft #WorkingCapital #MSME\n\nCredNest is a debt-capital facilitator, not a lender or NBFC. Loan approval and terms are at the lender's sole discretion."
  }
 ]
