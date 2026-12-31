@@ -6142,7 +6142,7 @@
   "id": "D0108-machine",
   "type": "reel",
   "publish_at": "2027-01-08T12:30:00+05:30",
-  "status": "needs_voice",
+  "status": "ready",
   "media": [
    "media/D0108-machine/reel.mp4"
   ],
